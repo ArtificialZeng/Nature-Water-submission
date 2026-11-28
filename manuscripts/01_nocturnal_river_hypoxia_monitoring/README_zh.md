@@ -5,7 +5,7 @@
 **英文标题：** *Equal-budget monitoring protocols for nocturnal river hypoxia across U.S. and English networks*  
 **目标期刊与类型：** *Nature Water* — **Analysis**  
 **评审模式：** 双盲评审（Double-Anonymized Peer Review, DAPR）  
-**出版选项：** 传统订阅出版（`\$0` 强制版面费，不选付费 OA）
+**出版选项：** 传统订阅出版（`$0` 强制版面费，不选付费 OA）
 
 ---
 
