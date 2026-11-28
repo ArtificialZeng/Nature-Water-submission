@@ -1,0 +1,234 @@
+{
+  "us_wqp_replay": {
+    "label": "U.S. WQP Clean Archived Visits (2021-2023)",
+    "network": "USGS",
+    "n_sites_with_matched_visits": 59,
+    "n_site_years": 142,
+    "n_real_crew_visit_days": 747,
+    "n_actionable_nights_visited": 49,
+    "total_det_ep_actual_discrete_grab": 22,
+    "total_det_ep_actual_sonde_ts": 28,
+    "total_det_ep_first_light_same_dates": 45,
+    "total_det_ep_predawn_same_dates": 45,
+    "actual_ep_per_100_visits": 3.75,
+    "first_light_ep_per_100_visits_raw": 6.02,
+    "first_light_ep_per_100_dayeq_115x": 5.24,
+    "predawn_ep_per_100_dayeq_175x": 3.44,
+    "paired_first_light_vs_actual_equal_visits": {
+      "rate_a": 6.024096385542169,
+      "rate_ref": 3.748326639892905,
+      "diff": 2.275769745649264,
+      "se": 0.9618508943834123,
+      "ci95": [
+        0.35041599322125516,
+        4.201123498077273
+      ],
+      "p_val": 0.021342042985321497,
+      "n_clusters": 59
+    },
+    "paired_first_light_vs_actual_cost115x": {
+      "rate_a": 5.238344683080147,
+      "rate_ref": 3.748326639892905,
+      "diff": 1.4900180431872418,
+      "se": 0.8117215433989062,
+      "ci95": [
+        -0.13481916249170434,
+        3.114855248866188
+      ],
+      "p_val": 0.07154107196200132,
+      "n_clusters": 59
+    },
+    "paired_predawn_vs_actual_cost175x": {
+      "rate_a": 3.442340791738382,
+      "rate_ref": 3.748326639892905,
+      "diff": -0.3059858481545228,
+      "se": 0.6361834629644236,
+      "ci95": [
+        -1.5794454090944725,
+        0.9674737127854269
+      ],
+      "p_val": 0.6323465431602395,
+      "n_clusters": 59
+    },
+    "exact_budget_reallocation_using_prior_real_visits": {
+      "n_eval_years": 2,
+      "eval_years": [
+        2022,
+        2023
+      ],
+      "total_elig_site_years": 83,
+      "total_realized_warm_visits": 403,
+      "total_realized_annual_budget_dayeq": 806.0,
+      "total_sondes_funded_sy": 17,
+      "actual_visits_ep_per_100_dayeq": 1.24,
+      "first_light_115x_ep_per_100_dayeq": 2.16,
+      "random_sonde_ep_per_100_dayeq": 26.95,
+      "simple_history_sonde_ep_per_100_dayeq": 75.72,
+      "simple_vs_actual_ratio": 61.03,
+      "simple_vs_random_ratio": 2.81,
+      "by_year": [
+        {
+          "year": 2022,
+          "n_elig_sites": 48,
+          "realized_warm_visits": 253,
+          "realized_annual_budget_dayeq": 506.0,
+          "n_sondes_funded": 10,
+          "actual_visits_det_eps": 4.0,
+          "first_light_shift_det_eps": 11.0,
+          "random_sonde_det_eps": 109.87149112126748,
+          "simple_history_sonde_det_eps": 345.8112244897959,
+          "total_true_eps_in_elig": 512
+        },
+        {
+          "year": 2023,
+          "n_elig_sites": 35,
+          "realized_warm_visits": 150,
+          "realized_annual_budget_dayeq": 300.0,
+          "n_sondes_funded": 7,
+          "actual_visits_det_eps": 6.0,
+          "first_light_shift_det_eps": 9.0,
+          "random_sonde_det_eps": 107.32673999110412,
+          "simple_history_sonde_det_eps": 264.5042016806723,
+          "total_true_eps_in_elig": 559
+        }
+      ]
+    }
+  },
+  "uk_ea_wqa_replay": {
+    "le_0p5km_primary": {
+      "label": "England EA WQA Co-Located (0.5 km, 2012-2024)",
+      "network": "EA",
+      "n_sites_with_matched_visits": 21,
+      "n_site_years": 45,
+      "n_real_crew_visit_days": 229,
+      "n_actionable_nights_visited": 10,
+      "total_det_ep_actual_discrete_grab": 3,
+      "total_det_ep_actual_sonde_ts": 7,
+      "total_det_ep_first_light_same_dates": 7,
+      "total_det_ep_predawn_same_dates": 7,
+      "actual_ep_per_100_visits": 3.06,
+      "first_light_ep_per_100_visits_raw": 3.06,
+      "first_light_ep_per_100_dayeq_115x": 2.66,
+      "predawn_ep_per_100_dayeq_175x": 1.75,
+      "paired_first_light_vs_actual_equal_visits": {
+        "rate_a": 3.056768558951965,
+        "rate_ref": 3.056768558951965,
+        "diff": 0.0,
+        "se": 0.6328112116239929,
+        "ci95": [
+          -1.3200210564676724,
+          1.3200210564676724
+        ],
+        "p_val": 1.0,
+        "n_clusters": 21
+      },
+      "paired_first_light_vs_actual_cost115x": {
+        "rate_a": 2.65805961647997,
+        "rate_ref": 3.056768558951965,
+        "diff": -0.3987089424719952,
+        "se": 0.6227036472784525,
+        "ci95": [
+          -1.6976459891739826,
+          0.9002281042299922
+        ],
+        "p_val": 0.529254142946463,
+        "n_clusters": 21
+      },
+      "paired_predawn_vs_actual_cost175x": {
+        "rate_a": 1.7467248908296944,
+        "rate_ref": 3.056768558951965,
+        "diff": -1.3100436681222707,
+        "se": 0.7872434331636619,
+        "ci95": [
+          -2.9522046938017565,
+          0.33211735755721516
+        ],
+        "p_val": 0.11168492876381197,
+        "n_clusters": 21
+      },
+      "exact_budget_reallocation_using_prior_real_visits": {
+        "n_eval_years": 1,
+        "eval_years": [
+          2024
+        ],
+        "total_elig_site_years": 9,
+        "total_realized_warm_visits": 48,
+        "total_realized_annual_budget_dayeq": 96.0,
+        "total_sondes_funded_sy": 2,
+        "actual_visits_ep_per_100_dayeq": 1.04,
+        "first_light_115x_ep_per_100_dayeq": 0.0,
+        "random_sonde_ep_per_100_dayeq": 4.55,
+        "simple_history_sonde_ep_per_100_dayeq": 5.43,
+        "simple_vs_actual_ratio": 5.22,
+        "simple_vs_random_ratio": 1.19,
+        "by_year": [
+          {
+            "year": 2024,
+            "n_elig_sites": 9,
+            "realized_warm_visits": 48,
+            "realized_annual_budget_dayeq": 96.0,
+            "n_sondes_funded": 2,
+            "actual_visits_det_eps": 1.0,
+            "first_light_shift_det_eps": 0.0,
+            "random_sonde_det_eps": 4.372655286865813,
+            "simple_history_sonde_det_eps": 5.216216216216216,
+            "total_true_eps_in_elig": 21
+          }
+        ]
+      }
+    },
+    "le_0p25km_strict": {
+      "label": "England EA WQA Co-Located (0.25 km, 2012-2024)",
+      "network": "EA",
+      "n_sites_with_matched_visits": 18,
+      "n_site_years": 38,
+      "n_real_crew_visit_days": 162,
+      "n_actionable_nights_visited": 7,
+      "total_det_ep_actual_discrete_grab": 3,
+      "total_det_ep_actual_sonde_ts": 6,
+      "total_det_ep_first_light_same_dates": 5,
+      "total_det_ep_predawn_same_dates": 5,
+      "actual_ep_per_100_visits": 3.7,
+      "first_light_ep_per_100_visits_raw": 3.09,
+      "first_light_ep_per_100_dayeq_115x": 2.68,
+      "predawn_ep_per_100_dayeq_175x": 1.76,
+      "paired_first_light_vs_actual_equal_visits": {
+        "rate_a": 3.0864197530864197,
+        "rate_ref": 3.7037037037037037,
+        "diff": -0.617283950617284,
+        "se": 0.6283421353440761,
+        "ci95": [
+          -1.9429699759752654,
+          0.7084020747406974
+        ],
+        "p_val": 0.33967801642819806,
+        "n_clusters": 18
+      },
+      "paired_first_light_vs_actual_cost115x": {
+        "rate_a": 2.6838432635534084,
+        "rate_ref": 3.7037037037037037,
+        "diff": -1.0198604401502953,
+        "se": 0.7153315216418411,
+        "ci95": [
+          -2.529078027825461,
+          0.4893571475248706
+        ],
+        "p_val": 0.1720541528077031,
+        "n_clusters": 18
+      },
+      "paired_predawn_vs_actual_cost175x": {
+        "rate_a": 1.763668430335097,
+        "rate_ref": 3.7037037037037037,
+        "diff": -1.9400352733686068,
+        "se": 1.0239521640617144,
+        "ci95": [
+          -4.100385500062147,
+          0.22031495332493334
+        ],
+        "p_val": 0.0752777921625647,
+        "n_clusters": 18
+      },
+      "exact_budget_reallocation_using_prior_real_visits": {}
+    }
+  }
+}

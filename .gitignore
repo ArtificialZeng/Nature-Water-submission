@@ -1,0 +1,24 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Raw public-API caches (large binaries; re-fetchable via stage1/stage2 ingestion scripts)
+*.parquet
+*.feather
+*.h5
+*.nc
+*.sqlite
+*.db
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp

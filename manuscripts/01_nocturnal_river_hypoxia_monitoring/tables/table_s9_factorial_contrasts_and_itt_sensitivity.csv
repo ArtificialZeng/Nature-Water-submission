@@ -1,0 +1,75 @@
+network,cohort_or_scenario,n_sy,factor,contrast,rate_a,rate_ref,diff_ep_100,by_ci95_lo,by_ci95_hi,basin_ci95_lo,basin_ci95_hi,cov_diff_pp,cov_basin_ci95_lo,cov_basin_ci95_hi
+United States (USGS),"April-1 ITT (Primary, Central K40)",406,Factor A (Agency clock fixed),simple_history_vs_random,41.14,13.82,27.32,18.82,35.83,12.38,42.27,0.01,-4.49,4.5
+United States (USGS),"April-1 ITT (Primary, Central K40)",406,Factor A (Agency clock fixed),composite_vs_random,41.62,13.82,27.8,19.22,36.38,12.69,42.91,-0.5,-5.75,4.75
+United States (USGS),"April-1 ITT (Primary, Central K40)",406,Factor A (Agency clock fixed),composite_vs_simple_history,41.62,41.14,0.48,-0.81,1.77,-1.49,2.45,-0.51,-1.94,0.92
+United States (USGS),"April-1 ITT (Primary, Central K40)",406,Factor A (Agency clock fixed),static_geo_vs_random,15.55,13.82,1.74,-3.87,7.35,-5.9,9.37,-0.29,-6.69,6.11
+United States (USGS),"April-1 ITT (Primary, Central K40)",406,Factor A (30 min after sunrise fixed),simple_history_vs_random,41.46,14.31,27.15,18.74,35.55,12.38,41.92,-0.91,-4.69,2.87
+United States (USGS),"April-1 ITT (Primary, Central K40)",406,Factor A (30 min after sunrise fixed),composite_vs_random,41.94,14.31,27.62,19.14,36.1,12.69,42.55,-1.6,-5.76,2.55
+United States (USGS),"April-1 ITT (Primary, Central K40)",406,Factor A (30 min after sunrise fixed),composite_vs_simple_history,41.94,41.46,0.47,-0.79,1.74,-1.46,2.41,-0.69,-1.52,0.14
+United States (USGS),"April-1 ITT (Primary, Central K40)",406,Factor A (30 min after sunrise fixed),static_geo_vs_random,15.99,14.31,1.68,-3.85,7.21,-5.81,9.17,-2.09,-6.22,2.04
+United States (USGS),"April-1 ITT (Primary, Central K40)",406,Factor B (30m after SR - Agency clk),within_grab_only,3.08,2.31,0.77,0.45,1.09,0.25,1.29,10.81,7.01,14.6
+United States (USGS),"April-1 ITT (Primary, Central K40)",406,Factor B (30m after SR - Agency clk),within_random_20pct,14.31,13.82,0.5,0.28,0.71,0.15,0.84,8.55,5.44,11.65
+United States (USGS),"April-1 ITT (Primary, Central K40)",406,Factor B (30m after SR - Agency clk),within_simple_history_20pct,41.46,41.14,0.32,0.18,0.46,0.13,0.51,7.62,4.44,10.8
+United States (USGS),"April-1 ITT (Primary, Central K40)",406,Factor B (30m after SR - Agency clk),within_composite_20pct,41.94,41.62,0.32,0.17,0.46,0.13,0.51,7.44,3.94,10.95
+United States (USGS),All-Prev-Yr ITT,406,Factor A (Agency clock fixed),simple_history_vs_random,41.02,13.07,27.95,18.92,36.98,12.29,43.61,0.5,-4.18,5.19
+United States (USGS),All-Prev-Yr ITT,406,Factor A (Agency clock fixed),composite_vs_random,41.68,13.07,28.61,19.81,37.42,13.22,44.01,0.22,-5.18,5.62
+United States (USGS),All-Prev-Yr ITT,406,Factor A (Agency clock fixed),composite_vs_simple_history,41.68,41.02,0.66,-1.08,2.4,-1.91,3.23,-0.28,-1.68,1.12
+United States (USGS),All-Prev-Yr ITT,406,Factor A (Agency clock fixed),static_geo_vs_random,15.55,13.07,2.49,-2.8,7.77,-4.51,9.48,0.41,-5.89,6.71
+United States (USGS),All-Prev-Yr ITT,406,Factor A (30 min after sunrise fixed),simple_history_vs_random,41.34,13.56,27.78,18.87,36.7,12.31,43.26,-0.23,-4.36,3.9
+United States (USGS),All-Prev-Yr ITT,406,Factor A (30 min after sunrise fixed),composite_vs_random,42.0,13.56,28.44,19.74,37.15,13.23,43.66,-0.81,-5.24,3.62
+United States (USGS),All-Prev-Yr ITT,406,Factor A (30 min after sunrise fixed),composite_vs_simple_history,42.0,41.34,0.66,-1.05,2.37,-1.87,3.19,-0.58,-1.45,0.29
+United States (USGS),All-Prev-Yr ITT,406,Factor A (30 min after sunrise fixed),static_geo_vs_random,15.99,13.56,2.43,-2.78,7.64,-4.42,9.28,-1.37,-5.28,2.55
+United States (USGS),All-Prev-Yr ITT,406,Factor B (30m after SR - Agency clk),within_grab_only,3.08,2.31,0.77,0.45,1.09,0.25,1.29,10.81,7.01,14.6
+United States (USGS),All-Prev-Yr ITT,406,Factor B (30m after SR - Agency clk),within_random_20pct,13.56,13.07,0.49,0.28,0.7,0.15,0.83,8.53,5.41,11.64
+United States (USGS),All-Prev-Yr ITT,406,Factor B (30m after SR - Agency clk),within_simple_history_20pct,41.34,41.02,0.32,0.18,0.47,0.13,0.52,7.79,4.5,11.08
+United States (USGS),All-Prev-Yr ITT,406,Factor B (30m after SR - Agency clk),within_composite_20pct,42.0,41.68,0.32,0.18,0.46,0.13,0.51,7.49,3.97,11.01
+United States (USGS),Nested >=60d Complete-Case (n=398 SY),398,Factor A (Agency clock fixed),simple_history_vs_random,42.61,13.16,29.45,20.18,38.72,13.26,45.63,0.0,0.0,0.0
+United States (USGS),Nested >=60d Complete-Case (n=398 SY),398,Factor A (Agency clock fixed),composite_vs_simple_history,43.28,42.61,0.67,-0.65,1.99,-0.65,1.99,0.0,0.0,0.0
+United States (USGS),Nested >=60d Complete-Case (n=398 SY),398,Factor B (30m after SR - Agency clk),within_simple_history_20pct,42.93,42.61,0.31,0.17,0.46,0.17,0.46,7.58,4.37,10.8
+United States (USGS),April-1 ITT Cost Band (K24 day-eq/yr),406,Factor A (Agency clock fixed),simple_history_vs_random,41.21,14.09,27.12,17.67,36.56,10.39,43.84,-0.29,-4.55,3.98
+United States (USGS),April-1 ITT Cost Band (K24 day-eq/yr),406,"Factor B (30m after SR - Agency clk, fixed Simple Hist.)",within_simple_history_20pct,41.6,41.21,0.39,0.21,0.57,0.15,0.64,7.92,4.64,11.2
+United States (USGS),April-1 ITT Cost Band (K32 day-eq/yr),406,Factor A (Agency clock fixed),simple_history_vs_random,41.18,13.95,27.22,18.26,36.18,11.42,43.03,-0.11,-4.43,4.22
+United States (USGS),April-1 ITT Cost Band (K32 day-eq/yr),406,"Factor B (30m after SR - Agency clk, fixed Simple Hist.)",within_simple_history_20pct,41.53,41.18,0.35,0.19,0.51,0.13,0.57,7.54,4.4,10.68
+United States (USGS),April-1 ITT Cost Band (K40 day-eq/yr [Central Primary]),406,Factor A (Agency clock fixed),simple_history_vs_random,41.14,13.82,27.32,18.82,35.83,12.38,42.27,0.01,-4.49,4.5
+United States (USGS),April-1 ITT Cost Band (K40 day-eq/yr [Central Primary]),406,"Factor B (30m after SR - Agency clk, fixed Simple Hist.)",within_simple_history_20pct,41.46,41.14,0.32,0.18,0.46,0.13,0.51,7.62,4.44,10.8
+United States (USGS),April-1 ITT Cost Band (K48 day-eq/yr),406,Factor A (Agency clock fixed),simple_history_vs_random,41.11,13.67,27.44,19.34,35.53,13.28,41.6,0.38,-4.23,5.0
+United States (USGS),April-1 ITT Cost Band (K48 day-eq/yr),406,"Factor B (30m after SR - Agency clk, fixed Simple Hist.)",within_simple_history_20pct,41.39,41.11,0.29,0.16,0.41,0.12,0.46,7.41,4.31,10.51
+United States (USGS),April-1 ITT Cost Band (K60 day-eq/yr),406,Factor A (Agency clock fixed),simple_history_vs_random,41.06,13.45,27.62,20.03,35.2,14.47,40.76,0.98,-3.79,5.75
+United States (USGS),April-1 ITT Cost Band (K60 day-eq/yr),406,"Factor B (30m after SR - Agency clk, fixed Simple Hist.)",within_simple_history_20pct,41.31,41.06,0.24,0.14,0.35,0.11,0.38,6.85,3.9,9.79
+England (EA),"April-1 ITT (Primary, Central K40)",133,Factor A (Agency clock fixed),simple_history_vs_random,29.4,11.28,18.12,6.72,29.52,-0.02,36.26,5.14,-2.9,13.17
+England (EA),"April-1 ITT (Primary, Central K40)",133,Factor A (Agency clock fixed),composite_vs_random,31.12,11.28,19.84,7.99,31.7,-0.21,39.9,5.55,-1.97,13.08
+England (EA),"April-1 ITT (Primary, Central K40)",133,Factor A (Agency clock fixed),composite_vs_simple_history,31.12,29.4,1.73,-0.94,4.39,-1.23,4.69,0.42,-3.46,4.29
+England (EA),"April-1 ITT (Primary, Central K40)",133,Factor A (Agency clock fixed),static_geo_vs_random,17.01,11.28,5.73,-3.32,14.79,-2.84,14.31,3.75,-12.18,19.68
+England (EA),"April-1 ITT (Primary, Central K40)",133,Factor A (30 min after sunrise fixed),simple_history_vs_random,29.61,11.51,18.1,6.71,29.48,-0.05,36.25,4.94,-3.59,13.47
+England (EA),"April-1 ITT (Primary, Central K40)",133,Factor A (30 min after sunrise fixed),composite_vs_random,31.32,11.51,19.81,7.96,31.66,-0.3,39.92,4.26,-4.26,12.79
+England (EA),"April-1 ITT (Primary, Central K40)",133,Factor A (30 min after sunrise fixed),composite_vs_simple_history,31.32,29.61,1.71,-0.98,4.4,-1.24,4.67,-0.67,-3.88,2.53
+England (EA),"April-1 ITT (Primary, Central K40)",133,Factor A (30 min after sunrise fixed),static_geo_vs_random,17.29,11.51,5.77,-3.24,14.79,-2.69,14.23,4.26,-9.93,18.46
+England (EA),"April-1 ITT (Primary, Central K40)",133,Factor B (30m after SR - Agency clk),within_grab_only,1.97,1.61,0.36,0.03,0.7,-0.15,0.87,5.77,-4.01,15.54
+England (EA),"April-1 ITT (Primary, Central K40)",133,Factor B (30m after SR - Agency clk),within_random_20pct,11.51,11.28,0.24,0.03,0.44,-0.07,0.54,4.84,-2.15,11.83
+England (EA),"April-1 ITT (Primary, Central K40)",133,Factor B (30m after SR - Agency clk),within_simple_history_20pct,29.61,29.4,0.21,0.02,0.41,-0.06,0.49,4.64,-1.66,10.94
+England (EA),"April-1 ITT (Primary, Central K40)",133,Factor B (30m after SR - Agency clk),within_composite_20pct,31.32,31.12,0.2,0.02,0.39,-0.0,0.41,3.55,-1.18,8.27
+England (EA),All-Prev-Yr ITT,159,Factor A (Agency clock fixed),simple_history_vs_random,24.37,7.72,16.64,6.47,26.82,0.14,33.15,4.9,-1.71,11.51
+England (EA),All-Prev-Yr ITT,159,Factor A (Agency clock fixed),composite_vs_random,25.39,7.72,17.67,7.29,28.04,-0.42,35.75,5.56,-1.32,12.44
+England (EA),All-Prev-Yr ITT,159,Factor A (Agency clock fixed),composite_vs_simple_history,25.39,24.37,1.02,-1.68,3.73,-2.02,4.06,0.66,-2.69,4.0
+England (EA),All-Prev-Yr ITT,159,Factor A (Agency clock fixed),static_geo_vs_random,14.07,7.72,6.35,-1.33,14.03,-1.44,14.14,4.73,-9.49,18.95
+England (EA),All-Prev-Yr ITT,159,Factor A (30 min after sunrise fixed),simple_history_vs_random,24.56,7.92,16.64,6.47,26.81,0.09,33.19,5.37,-1.97,12.71
+England (EA),All-Prev-Yr ITT,159,Factor A (30 min after sunrise fixed),composite_vs_random,25.58,7.92,17.66,7.27,28.05,-0.51,35.83,4.93,-2.72,12.59
+England (EA),All-Prev-Yr ITT,159,Factor A (30 min after sunrise fixed),composite_vs_simple_history,25.58,24.56,1.02,-1.68,3.72,-2.01,4.05,-0.44,-3.49,2.61
+England (EA),All-Prev-Yr ITT,159,Factor A (30 min after sunrise fixed),static_geo_vs_random,14.29,7.92,6.37,-1.27,14.01,-1.33,14.07,5.38,-7.18,17.94
+England (EA),All-Prev-Yr ITT,159,Factor B (30m after SR - Agency clk),within_grab_only,1.65,1.34,0.31,0.03,0.59,-0.1,0.72,5.19,-4.54,14.92
+England (EA),All-Prev-Yr ITT,159,Factor B (30m after SR - Agency clk),within_random_20pct,7.92,7.72,0.2,-0.02,0.41,-0.11,0.5,4.3,-3.43,12.03
+England (EA),All-Prev-Yr ITT,159,Factor B (30m after SR - Agency clk),within_simple_history_20pct,24.56,24.37,0.19,0.0,0.38,-0.06,0.45,4.77,-1.74,11.28
+England (EA),All-Prev-Yr ITT,159,Factor B (30m after SR - Agency clk),within_composite_20pct,25.58,25.39,0.19,-0.0,0.39,-0.02,0.41,3.68,-1.49,8.84
+England (EA),Nested >=60d Complete-Case (n=124 SY),124,Factor A (Agency clock fixed),simple_history_vs_random,33.2,12.22,20.98,9.01,32.95,0.93,41.03,0.0,0.0,0.0
+England (EA),Nested >=60d Complete-Case (n=124 SY),124,Factor A (Agency clock fixed),composite_vs_simple_history,34.71,33.2,1.52,-1.07,4.1,-1.07,4.1,0.0,0.0,0.0
+England (EA),Nested >=60d Complete-Case (n=124 SY),124,Factor B (30m after SR - Agency clk),within_simple_history_20pct,33.4,33.2,0.2,0.01,0.4,0.01,0.4,3.8,-2.37,9.98
+England (EA),April-1 ITT Cost Band (K24 day-eq/yr),133,Factor A (Agency clock fixed),simple_history_vs_random,29.47,11.48,17.99,5.73,30.25,-1.39,37.37,5.01,-3.58,13.6
+England (EA),April-1 ITT Cost Band (K24 day-eq/yr),133,"Factor B (30m after SR - Agency clk, fixed Simple Hist.)",within_simple_history_20pct,29.73,29.47,0.26,0.02,0.5,-0.09,0.61,4.15,-2.25,10.54
+England (EA),April-1 ITT Cost Band (K32 day-eq/yr),133,Factor A (Agency clock fixed),simple_history_vs_random,29.44,11.39,18.05,6.23,29.87,-0.69,36.8,4.74,-3.08,12.56
+England (EA),April-1 ITT Cost Band (K32 day-eq/yr),133,"Factor B (30m after SR - Agency clk, fixed Simple Hist.)",within_simple_history_20pct,29.67,29.44,0.23,0.01,0.44,-0.08,0.53,4.52,-1.4,10.43
+England (EA),April-1 ITT Cost Band (K40 day-eq/yr [Central Primary]),133,Factor A (Agency clock fixed),simple_history_vs_random,29.4,11.28,18.12,6.72,29.52,-0.02,36.26,5.14,-2.9,13.17
+England (EA),April-1 ITT Cost Band (K40 day-eq/yr [Central Primary]),133,"Factor B (30m after SR - Agency clk, fixed Simple Hist.)",within_simple_history_20pct,29.61,29.4,0.21,0.02,0.41,-0.06,0.49,4.64,-1.66,10.94
+England (EA),April-1 ITT Cost Band (K48 day-eq/yr),133,Factor A (Agency clock fixed),simple_history_vs_random,29.37,11.18,18.19,7.18,29.2,0.62,35.76,5.5,-2.79,13.78
+England (EA),April-1 ITT Cost Band (K48 day-eq/yr),133,"Factor B (30m after SR - Agency clk, fixed Simple Hist.)",within_simple_history_20pct,29.55,29.37,0.18,0.01,0.36,-0.07,0.44,3.74,-2.38,9.86
+England (EA),April-1 ITT Cost Band (K60 day-eq/yr),133,Factor A (Agency clock fixed),simple_history_vs_random,29.29,11.02,18.28,7.81,28.75,1.5,35.05,6.13,-2.18,14.45
+England (EA),April-1 ITT Cost Band (K60 day-eq/yr),133,"Factor B (30m after SR - Agency clk, fixed Simple Hist.)",within_simple_history_20pct,29.46,29.29,0.17,0.01,0.32,-0.04,0.37,4.44,-0.86,9.75

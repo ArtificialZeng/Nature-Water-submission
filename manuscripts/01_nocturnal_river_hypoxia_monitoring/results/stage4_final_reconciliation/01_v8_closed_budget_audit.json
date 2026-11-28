@@ -1,0 +1,2380 @@
+{
+  "version": "v8",
+  "source_v7_receipt": "D:\\AI_Science\\antigravity\\d4_v7_nature_water_20261128\\results\\01_v7_closed_budget_replay.json",
+  "budget_accounting_distinction": {
+    "zero_overspend_rule": "n_sonde_years * K_annual + startup_screening + n_bg_grabs * unit_cost_grab <= realized_budget_B_t (atol = 1e-6; satisfied on 450/450 rows).",
+    "zero_remainder_vs_integer_remainder": "Exact zero remainder (B_t - paid = 0.00 day-eq) holds on integer 1.00x unit-cost arms without fractional startup charges (e.g., U.S. 2022: 6*40 + 13*1.00 = 253.00/253.00; 2023: 3*40 + 30*1.00 = 150.00/150.00; pooled: 9*40 + 43*1.00 = 403.00/403.00). On 1.15x shifted-grab or fractional startup-amortized arms, integer visit counts produce small non-negative sub-visit remainders (0.10 to 1.35 day-eq, strictly < 1 visit cost) while preserving strict zero overspend.",
+    "n_rows_total": 450,
+    "n_rows_zero_overspend": 450,
+    "n_rows_exact_zero_remainder": 275,
+    "n_rows_positive_subvisit_remainder": 175
+  },
+  "us_matched_warm_season_scope": {
+    "definition": "403 represents strictly the matched warm-season (May-October) co-located WQP visit records on prior-matched U.S. stations in 2022-2023 (253 in 2022 across 48 sites + 150 in 2023 across 35 sites), out of 747 total matched warm-season visit-days across 59 rivers in 2021-2023.",
+    "sonde_years_breakdown": {
+      "year_2022_sonde_years": 6,
+      "year_2023_sonde_years": 3,
+      "pooled_2022_2023_sonde_years": 9,
+      "why_6_plus_3_not_5_plus_4": "At standardized K = 40 day-eq/sonde-year, floor(253/40) = 6 sonde-years in 2022 (240 + 13 grabs = 253.00) and floor(150/40) = 3 sonde-years in 2023 (120 + 30 grabs = 150.00); 4 sonde-years in 2023 would cost 160 > 150 and violate zero overspend."
+    },
+    "by_year_prior_wqp_audit": {
+      "2021": {
+        "year": 2021,
+        "n_candidate_sites_total": 53,
+        "total_matched_warm_visits": 301,
+        "n_sites_with_prior_wqp": 0,
+        "visits_with_prior_wqp": 0,
+        "n_sites_no_prior_wqp": 53,
+        "visits_no_prior_wqp": 301,
+        "no_prior_station_ids": [
+          "01196500",
+          "01463500",
+          "01649190",
+          "01649500",
+          "01650800",
+          "02239501",
+          "02397530",
+          "03254520",
+          "03275500",
+          "03353200",
+          "03353415",
+          "03353420",
+          "03374100",
+          "03378500",
+          "04024000",
+          "04199000",
+          "04199500",
+          "04200500",
+          "04208000",
+          "04212100",
+          "05051522",
+          "05054000",
+          "05062130",
+          "05082500",
+          "05114000",
+          "05117500",
+          "05124000",
+          "05517500",
+          "05518000",
+          "05524500",
+          "05553700",
+          "06856600",
+          "06887500",
+          "06889110",
+          "06889160",
+          "06892350",
+          "06893620",
+          "06893820",
+          "06934500",
+          "07109500",
+          "08068500",
+          "08069500",
+          "08181800",
+          "09085000",
+          "09085150",
+          "09136100",
+          "09149500",
+          "09163500",
+          "09315000",
+          "11126000",
+          "375350097262800",
+          "391953108130201",
+          "453030122560101"
+        ],
+        "latest_prior_year": 0,
+        "n_elig_sites_with_visits_in_latest_prior_yr": 0,
+        "prior_yr_visits_on_elig_sites": 0,
+        "amortized_startup_H5_dayeq": 0.0
+      },
+      "2022": {
+        "year": 2022,
+        "n_candidate_sites_total": 52,
+        "total_matched_warm_visits": 284,
+        "n_sites_with_prior_wqp": 48,
+        "visits_with_prior_wqp": 253,
+        "n_sites_no_prior_wqp": 4,
+        "visits_no_prior_wqp": 31,
+        "no_prior_station_ids": [
+          "08057410",
+          "14162200",
+          "393259107194801",
+          "453004122510301"
+        ],
+        "latest_prior_year": 2021,
+        "n_elig_sites_with_visits_in_latest_prior_yr": 48,
+        "prior_yr_visits_on_elig_sites": 274,
+        "amortized_startup_H5_dayeq": 54.8
+      },
+      "2023": {
+        "year": 2023,
+        "n_candidate_sites_total": 37,
+        "total_matched_warm_visits": 162,
+        "n_sites_with_prior_wqp": 35,
+        "visits_with_prior_wqp": 150,
+        "n_sites_no_prior_wqp": 2,
+        "visits_no_prior_wqp": 12,
+        "no_prior_station_ids": [
+          "04231600",
+          "06887000"
+        ],
+        "latest_prior_year": 2022,
+        "n_elig_sites_with_visits_in_latest_prior_yr": 34,
+        "prior_yr_visits_on_elig_sites": 190,
+        "amortized_startup_H5_dayeq": 38.0
+      },
+      "2022-2023 (Pooled)": {
+        "n_candidate_sites_total": 89,
+        "n_sites_with_prior_wqp": 83,
+        "n_sites_no_prior_wqp": 6,
+        "prior_yr_visits_on_elig_sites": 464,
+        "amortized_startup_H5_dayeq": 92.8
+      },
+      "2021-2023 (Pooled)": {
+        "n_candidate_sites_total": 142,
+        "n_sites_with_prior_wqp": 83,
+        "n_sites_no_prior_wqp": 59,
+        "prior_yr_visits_on_elig_sites": 0,
+        "amortized_startup_H5_dayeq": 0.0
+      }
+    },
+    "zero_prior_and_tiebreak_rule": "Primary 2022-2023 actual-schedule replay enforces require_prior=True, enrolling only stations with >=1 prior-year (<= t-1) matched WQP record (2022: 48 with prior, 4 excluded with no prior; 2023: 35 with prior, 2 excluded with no prior). Deterministic ranking sorts Simple History ascending by (-frac_prior_lt5, min_prior_do, station_id) and Model Composite descending by (-P10 - 0.5*mean + 5*frac_lt6, or -min_do if 1 visit; tie-broken by ascending station_id). Any zero-prior candidate receives deterministic sentinel rank (+1.0, +999.0, station_id) / -999.0, strictly below all prior-record stations.",
+    "remaining_43_bg_grabs_allocation_rule": "After assigning n_sonde_years continuous sondes to the top-ranked (or randomly drawn) stations, all remaining background grab visits (13 in 2022 + 30 in 2023 = 43 at 1.00x; 11 + 26 = 37 at 1.15x) are allocated exclusively to non-sonde stations (0 background grabs to sonde-equipped stations), sampled uniformly without replacement from observed non-sonde archived visit-days (averaged over 200 without-replacement MC draws for targeted strategies and 400 joint sonde-plus-grab draws for the random benchmark).",
+    "historical_92p8_startup_origin": {
+      "formula": "startup_t = (observed matched WQP visits in Year t-1 across the eligible stations of Year t) / H, with H = 5 years, charged strictly to targeted sonde strategies.",
+      "year_2022": "274 matched 2021 WQP visits across the 48 eligible 2022 sites / 5 = 54.80 day-eq (funding 4 sonde-years [160] + 54.80 startup + 38 grabs [38] = 252.80 / 253.00, remainder 0.20).",
+      "year_2023": "190 matched 2022 WQP visits across the 34 of 35 eligible 2023 sites active in 2022 / 5 = 38.00 day-eq (funding 2 sonde-years [80] + 38.00 startup + 32 grabs [32] = 150.00 / 150.00, remainder 0.00).",
+      "pooled_2022_2023": "54.80 + 38.00 = 92.80 day-eq (funding 6 sonde-years [240] + 92.80 startup + 70 grabs [70] = 402.80 / 403.00, remainder 0.20; at 1.15x: 6 sonde-years [240] + 92.80 + 60 grabs [69.00] = 401.80 / 403.00, remainder 1.20)."
+    }
+  },
+  "v7_preserved_visit_shift_replays": {
+    "us_wqp_clean_2021_2023": {
+      "label": "U.S. WQP Clean Archived Visits (2021-2023)",
+      "network": "USGS",
+      "n_sites_with_matched_visits": 59,
+      "n_site_years": 142,
+      "n_real_crew_visit_days": 747,
+      "n_actionable_nights_visited": 49,
+      "n_actual_field_meter_det_eps": 22,
+      "n_actual_same_probe_det_eps": 28,
+      "n_after_sr30_same_dates_det_eps": 45,
+      "n_before_sr30_same_dates_det_eps": 45,
+      "actual_field_meter_ep_per_100": 2.95,
+      "actual_same_probe_ep_per_100": 3.75,
+      "after_sr30_equal_visit_ep_per_100": 6.02,
+      "after_sr30_cost115x_ep_per_100": 5.24,
+      "before_sr30_cost175x_ep_per_100": 3.44,
+      "paired_after_sr30_vs_same_probe_equal_visits": {
+        "rate_a": 6.024096385542169,
+        "rate_a_ci95": [
+          2.842833829693038,
+          9.2053589413913
+        ],
+        "rate_ref": 3.748326639892905,
+        "diff": 2.275769745649264,
+        "se": 0.9618508943834123,
+        "ci95": [
+          0.35041599322125516,
+          4.201123498077273
+        ],
+        "p_val": 0.021342042985321497,
+        "n_clusters": 59
+      },
+      "paired_after_sr30_vs_same_probe_cost115x": {
+        "rate_a": 5.238344683080147,
+        "rate_a_ci95": [
+          2.472029417124381,
+          8.004659949035913
+        ],
+        "rate_ref": 3.748326639892905,
+        "diff": 1.4900180431872418,
+        "se": 0.8117215433989062,
+        "ci95": [
+          -0.13481916249170434,
+          3.114855248866188
+        ],
+        "p_val": 0.07154107196200132,
+        "n_clusters": 59
+      },
+      "paired_before_sr30_vs_same_probe_cost175x": {
+        "rate_a": 3.442340791738382,
+        "rate_a_ci95": [
+          1.5988897519865903,
+          5.285791831490174
+        ],
+        "rate_ref": 3.748326639892905,
+        "diff": -0.3059858481545228,
+        "se": 0.6361834629644236,
+        "ci95": [
+          -1.5794454090944725,
+          0.9674737127854269
+        ],
+        "p_val": 0.6323465431602395,
+        "n_clusters": 59
+      },
+      "paired_after_sr30_vs_field_meter_equal_visits": {
+        "rate_a": 6.024096385542169,
+        "rate_a_ci95": [
+          2.842833829693038,
+          9.2053589413913
+        ],
+        "rate_ref": 2.9451137884872827,
+        "diff": 3.0789825970548863,
+        "se": 1.1050224385272236,
+        "ci95": [
+          0.8670398614821391,
+          5.2909253326276335
+        ],
+        "p_val": 0.007191827473017831,
+        "n_clusters": 59
+      },
+      "paired_after_sr30_vs_field_meter_cost115x": {
+        "rate_a": 5.238344683080147,
+        "rate_a_ci95": [
+          2.472029417124381,
+          8.004659949035913
+        ],
+        "rate_ref": 2.9451137884872827,
+        "diff": 2.293230894592864,
+        "se": 0.9417412567259509,
+        "ci95": [
+          0.4081309554636212,
+          4.178330833722107
+        ],
+        "p_val": 0.017983956136264467,
+        "n_clusters": 59
+      }
+    },
+    "uk_ea_wqa_le_0p5km": {
+      "label": "England EA WQA Co-Located (<=0.5 km, 2012-2024)",
+      "network": "EA",
+      "n_sites_with_matched_visits": 21,
+      "n_site_years": 45,
+      "n_real_crew_visit_days": 229,
+      "n_actionable_nights_visited": 10,
+      "n_actual_field_meter_det_eps": 3,
+      "n_actual_same_probe_det_eps": 7,
+      "n_after_sr30_same_dates_det_eps": 7,
+      "n_before_sr30_same_dates_det_eps": 7,
+      "actual_field_meter_ep_per_100": 1.31,
+      "actual_same_probe_ep_per_100": 3.06,
+      "after_sr30_equal_visit_ep_per_100": 3.06,
+      "after_sr30_cost115x_ep_per_100": 2.66,
+      "before_sr30_cost175x_ep_per_100": 1.75,
+      "paired_after_sr30_vs_same_probe_equal_visits": {
+        "rate_a": 3.056768558951965,
+        "rate_a_ci95": [
+          0.07546321860220484,
+          6.038073899301725
+        ],
+        "rate_ref": 3.056768558951965,
+        "diff": 0.0,
+        "se": 0.6328112116239929,
+        "ci95": [
+          -1.3200210564676724,
+          1.3200210564676724
+        ],
+        "p_val": 1.0,
+        "n_clusters": 21
+      },
+      "paired_after_sr30_vs_same_probe_cost115x": {
+        "rate_a": 2.65805961647997,
+        "rate_a_ci95": [
+          0.0656201900888731,
+          5.250499042871066
+        ],
+        "rate_ref": 3.056768558951965,
+        "diff": -0.3987089424719952,
+        "se": 0.6227036472784525,
+        "ci95": [
+          -1.6976459891739826,
+          0.9002281042299922
+        ],
+        "p_val": 0.529254142946463,
+        "n_clusters": 21
+      },
+      "paired_before_sr30_vs_same_probe_cost175x": {
+        "rate_a": 1.7467248908296944,
+        "rate_a_ci95": [
+          0.04312183920125956,
+          3.450327942458129
+        ],
+        "rate_ref": 3.056768558951965,
+        "diff": -1.3100436681222707,
+        "se": 0.7872434331636619,
+        "ci95": [
+          -2.9522046938017565,
+          0.33211735755721516
+        ],
+        "p_val": 0.11168492876381197,
+        "n_clusters": 21
+      },
+      "paired_after_sr30_vs_field_meter_equal_visits": {
+        "rate_a": 3.056768558951965,
+        "rate_a_ci95": [
+          0.07546321860220484,
+          6.038073899301725
+        ],
+        "rate_ref": 1.3100436681222707,
+        "diff": 1.7467248908296944,
+        "se": 1.0616907752104885,
+        "ci95": [
+          -0.4679232585587436,
+          3.9613730402181324
+        ],
+        "p_val": 0.11554867391604962,
+        "n_clusters": 21
+      },
+      "paired_after_sr30_vs_field_meter_cost115x": {
+        "rate_a": 2.65805961647997,
+        "rate_a_ci95": [
+          0.0656201900888731,
+          5.250499042871066
+        ],
+        "rate_ref": 1.3100436681222707,
+        "diff": 1.3480159483576992,
+        "se": 0.9366872989338082,
+        "ci95": [
+          -0.6058795187364181,
+          3.3019114154518165
+        ],
+        "p_val": 0.16558122811814857,
+        "n_clusters": 21
+      }
+    },
+    "uk_ea_wqa_le_0p25km": {
+      "label": "England EA WQA Co-Located (<=0.25 km, 2012-2024)",
+      "network": "EA",
+      "n_sites_with_matched_visits": 18,
+      "n_site_years": 38,
+      "n_real_crew_visit_days": 162,
+      "n_actionable_nights_visited": 7,
+      "n_actual_field_meter_det_eps": 3,
+      "n_actual_same_probe_det_eps": 6,
+      "n_after_sr30_same_dates_det_eps": 5,
+      "n_before_sr30_same_dates_det_eps": 5,
+      "actual_field_meter_ep_per_100": 1.85,
+      "actual_same_probe_ep_per_100": 3.7,
+      "after_sr30_equal_visit_ep_per_100": 3.09,
+      "after_sr30_cost115x_ep_per_100": 2.68,
+      "before_sr30_cost175x_ep_per_100": 1.76,
+      "paired_after_sr30_vs_same_probe_equal_visits": {
+        "rate_a": 3.0864197530864197,
+        "rate_a_ci95": [
+          0.021669492636446464,
+          6.151170013536393
+        ],
+        "rate_ref": 3.7037037037037037,
+        "diff": -0.617283950617284,
+        "se": 0.6283421353440761,
+        "ci95": [
+          -1.9429699759752654,
+          0.7084020747406974
+        ],
+        "p_val": 0.33967801642819806,
+        "n_clusters": 18
+      },
+      "paired_after_sr30_vs_same_probe_cost115x": {
+        "rate_a": 2.6838432635534084,
+        "rate_a_ci95": [
+          0.018843037075170876,
+          5.348843490031646
+        ],
+        "rate_ref": 3.7037037037037037,
+        "diff": -1.0198604401502953,
+        "se": 0.7153315216418411,
+        "ci95": [
+          -2.529078027825461,
+          0.4893571475248706
+        ],
+        "p_val": 0.1720541528077031,
+        "n_clusters": 18
+      },
+      "paired_before_sr30_vs_same_probe_cost175x": {
+        "rate_a": 1.763668430335097,
+        "rate_a_ci95": [
+          0.01238256722082598,
+          3.514954293449368
+        ],
+        "rate_ref": 3.7037037037037037,
+        "diff": -1.9400352733686068,
+        "se": 1.0239521640617144,
+        "ci95": [
+          -4.100385500062147,
+          0.22031495332493334
+        ],
+        "p_val": 0.0752777921625647,
+        "n_clusters": 18
+      },
+      "paired_after_sr30_vs_field_meter_equal_visits": {
+        "rate_a": 3.0864197530864197,
+        "rate_a_ci95": [
+          0.021669492636446464,
+          6.151170013536393
+        ],
+        "rate_ref": 1.8518518518518519,
+        "diff": 1.2345679012345678,
+        "se": 0.8079643772532904,
+        "ci95": [
+          -0.4700879282288182,
+          2.939223730697954
+        ],
+        "p_val": 0.14490513137113803,
+        "n_clusters": 18
+      },
+      "paired_after_sr30_vs_field_meter_cost115x": {
+        "rate_a": 2.6838432635534084,
+        "rate_a_ci95": [
+          0.018843037075170876,
+          5.348843490031646
+        ],
+        "rate_ref": 1.8518518518518519,
+        "diff": 0.8319914117015565,
+        "se": 0.7521403924551229,
+        "ci95": [
+          -0.7548861050179254,
+          2.4188689284210385
+        ],
+        "p_val": 0.28406360532911745,
+        "n_clusters": 18
+      }
+    }
+  },
+  "v7_preserved_closed_budget_summaries": {
+    "us_strict_observed_H5_K40": {
+      "per_year_audit": [
+        {
+          "year": 2022,
+          "status": "evaluated",
+          "n_sites": 48,
+          "n_impaired_sites": 23,
+          "realized_budget_B_t": 253.0,
+          "total_true_eps": 512,
+          "max_affordable_sondes_at_K": 6,
+          "max_affordable_sondes_after_startup": 6,
+          "sonde_feasible": true
+        },
+        {
+          "year": 2023,
+          "status": "evaluated",
+          "n_sites": 35,
+          "n_impaired_sites": 20,
+          "realized_budget_B_t": 150.0,
+          "total_true_eps": 559,
+          "max_affordable_sondes_at_K": 3,
+          "max_affordable_sondes_after_startup": 3,
+          "sonde_feasible": true
+        }
+      ],
+      "valid_years_used": [
+        2022,
+        2023
+      ],
+      "pooled_contrasts": {
+        "simple_vs_random_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 120.72952853598015,
+            "rate_a_ci95": [
+              -33.47143361488635,
+              274.93049068684667
+            ],
+            "rate_ref": 28.142679900744422,
+            "diff": 92.58684863523573,
+            "se": 68.17662845157936,
+            "ci95": [
+              -44.349939673491974,
+              229.52363694396342
+            ],
+            "p_val": 0.18054667629359744,
+            "n_clusters": 51
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 19.51162790697674,
+            "rate_a_ci95": [
+              5.416995572427542,
+              33.606260241525945
+            ],
+            "rate_ref": 13.813953488372093,
+            "diff": 5.697674418604649,
+            "se": 7.129140187655533,
+            "ci95": [
+              -8.6216250667546,
+              20.016973903963898
+            ],
+            "p_val": 0.42794950500818296,
+            "n_clusters": 51
+          }
+        },
+        "simple_vs_actual_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 120.72952853598015,
+            "rate_a_ci95": [
+              -33.47143361488635,
+              274.93049068684667
+            ],
+            "rate_ref": 2.4813895781637716,
+            "diff": 118.24813895781638,
+            "se": 76.81112375492192,
+            "ci95": [
+              -36.03154357083123,
+              272.527821486464
+            ],
+            "p_val": 0.1299957805354317,
+            "n_clusters": 51
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 19.51162790697674,
+            "rate_a_ci95": [
+              5.416995572427542,
+              33.606260241525945
+            ],
+            "rate_ref": 18.6046511627907,
+            "diff": 0.9069767441860428,
+            "se": 8.375076375723227,
+            "ci95": [
+              -15.914859224812659,
+              17.728812713184745
+            ],
+            "p_val": 0.9141953153743001,
+            "n_clusters": 51
+          }
+        },
+        "model_vs_random_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 147.12903225806454,
+            "rate_a_ci95": [
+              9.514397743762515,
+              284.74366677236657
+            ],
+            "rate_ref": 28.142679900744422,
+            "diff": 118.98635235732011,
+            "se": 59.745079657985215,
+            "ci95": [
+              -1.015171792911886,
+              238.98787650755213
+            ],
+            "p_val": 0.0518952343404675,
+            "n_clusters": 51
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 18.441860465116278,
+            "rate_a_ci95": [
+              4.308715871882644,
+              32.575005058349916
+            ],
+            "rate_ref": 13.813953488372093,
+            "diff": 4.627906976744185,
+            "se": 6.5751463948211235,
+            "ci95": [
+              -8.578663227970248,
+              17.834477181458617
+            ],
+            "p_val": 0.4847922412445147,
+            "n_clusters": 51
+          }
+        },
+        "model_vs_simple_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 147.12903225806454,
+            "rate_a_ci95": [
+              9.514397743762515,
+              284.74366677236657
+            ],
+            "rate_ref": 120.72952853598015,
+            "diff": 26.39950372208439,
+            "se": 39.24043698318226,
+            "ci95": [
+              -52.41723354330203,
+              105.21624098747081
+            ],
+            "p_val": 0.5041957969454902,
+            "n_clusters": 51
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 18.441860465116278,
+            "rate_a_ci95": [
+              4.308715871882644,
+              32.575005058349916
+            ],
+            "rate_ref": 19.51162790697674,
+            "diff": -1.0697674418604635,
+            "se": 7.399946750738645,
+            "ci95": [
+              -15.932997917116985,
+              13.793463033396058
+            ],
+            "p_val": 0.8856361048435171,
+            "n_clusters": 51
+          }
+        },
+        "simple_vs_random_after_sr30": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 120.86076263818161,
+            "rate_a_ci95": [
+              -33.49905433897614,
+              275.2205796153394
+            ],
+            "rate_ref": 27.49844739783878,
+            "diff": 93.36231524034284,
+            "se": 68.6805186846612,
+            "ci95": [
+              -44.58656638753996,
+              231.31119686822564
+            ],
+            "p_val": 0.18012862958365106,
+            "n_clusters": 51
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 19.337209302325583,
+            "rate_a_ci95": [
+              5.165057535803468,
+              33.509361068847696
+            ],
+            "rate_ref": 14.69767441860465,
+            "diff": 4.639534883720932,
+            "se": 6.5382189031872855,
+            "ci95": [
+              -8.492864271185331,
+              17.771934038627194
+            ],
+            "p_val": 0.4812470265696809,
+            "n_clusters": 51
+          }
+        },
+        "after_sr30_1p15x_vs_actual": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 4.326708074534161,
+            "rate_a_ci95": [
+              1.2528282905848616,
+              7.40058785848346
+            ],
+            "rate_ref": 2.4813895781637716,
+            "diff": 1.8453184963703895,
+            "se": 1.130192239609223,
+            "ci95": [
+              -0.42473942492228156,
+              4.115376417663061
+            ],
+            "p_val": 0.1088047633749456,
+            "n_clusters": 51
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 29.325581395348838,
+            "rate_a_ci95": [
+              14.563304016957888,
+              44.08785877373979
+            ],
+            "rate_ref": 18.6046511627907,
+            "diff": 10.720930232558139,
+            "se": 6.697997967861186,
+            "ci95": [
+              -2.7323946186218233,
+              24.174255083738103
+            ],
+            "p_val": 0.11576198933380288,
+            "n_clusters": 51
+          }
+        }
+      }
+    },
+    "us_strict_observed_H5_K40_with_startup": {
+      "per_year_audit": [
+        {
+          "year": 2022,
+          "status": "evaluated",
+          "n_sites": 48,
+          "n_impaired_sites": 23,
+          "realized_budget_B_t": 253.0,
+          "total_true_eps": 512,
+          "max_affordable_sondes_at_K": 6,
+          "max_affordable_sondes_after_startup": 4,
+          "sonde_feasible": true
+        },
+        {
+          "year": 2023,
+          "status": "evaluated",
+          "n_sites": 35,
+          "n_impaired_sites": 20,
+          "realized_budget_B_t": 150.0,
+          "total_true_eps": 559,
+          "max_affordable_sondes_at_K": 3,
+          "max_affordable_sondes_after_startup": 2,
+          "sonde_feasible": true
+        }
+      ],
+      "valid_years_used": [
+        2022,
+        2023
+      ],
+      "pooled_contrasts": {
+        "simple_vs_random_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 116.1717974180735,
+            "rate_a_ci95": [
+              -31.115390761598675,
+              263.45898559774565
+            ],
+            "rate_ref": 27.96526054590572,
+            "diff": 88.20653687216777,
+            "se": 64.90337606397308,
+            "ci95": [
+              -42.15573052722776,
+              218.5688042715633
+            ],
+            "p_val": 0.1802316295104358,
+            "n_clusters": 51
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 13.534883720930232,
+            "rate_a_ci95": [
+              2.7159810591526625,
+              24.353786382707803
+            ],
+            "rate_ref": 14.017441860465116,
+            "diff": -0.48255813953488413,
+            "se": 5.470887856013122,
+            "ci95": [
+              -11.471159794011434,
+              10.506043514941666
+            ],
+            "p_val": 0.9300663019619757,
+            "n_clusters": 51
+          }
+        },
+        "simple_vs_actual_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 116.1717974180735,
+            "rate_a_ci95": [
+              -31.115390761598675,
+              263.45898559774565
+            ],
+            "rate_ref": 2.4813895781637716,
+            "diff": 113.69040783990972,
+            "se": 73.33905925599565,
+            "ci95": [
+              -33.61542790161796,
+              260.9962435814374
+            ],
+            "p_val": 0.1274000057376199,
+            "n_clusters": 51
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 13.534883720930232,
+            "rate_a_ci95": [
+              2.7159810591526625,
+              24.353786382707803
+            ],
+            "rate_ref": 18.6046511627907,
+            "diff": -5.069767441860467,
+            "se": 7.575436929022683,
+            "ci95": [
+              -20.285480313793578,
+              10.145945430072645
+            ],
+            "p_val": 0.5064225049063291,
+            "n_clusters": 51
+          }
+        },
+        "model_vs_random_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 119.1422542204568,
+            "rate_a_ci95": [
+              -23.355016590193543,
+              261.63952503110715
+            ],
+            "rate_ref": 27.96526054590572,
+            "diff": 91.17699367455108,
+            "se": 62.35914203048955,
+            "ci95": [
+              -34.07502927357423,
+              216.4290166226764
+            ],
+            "p_val": 0.14996365790037958,
+            "n_clusters": 51
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 15.732558139534884,
+            "rate_a_ci95": [
+              4.129359300295015,
+              27.335756978774754
+            ],
+            "rate_ref": 14.017441860465116,
+            "diff": 1.7151162790697683,
+            "se": 5.885016016086113,
+            "ci95": [
+              -10.105286264898911,
+              13.535518823038448
+            ],
+            "p_val": 0.7719221649541703,
+            "n_clusters": 51
+          }
+        },
+        "model_vs_simple_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 119.1422542204568,
+            "rate_a_ci95": [
+              -23.355016590193543,
+              261.63952503110715
+            ],
+            "rate_ref": 116.1717974180735,
+            "diff": 2.9704568023833104,
+            "se": 23.861676963379658,
+            "ci95": [
+              -44.95713189241771,
+              50.898045497184334
+            ],
+            "p_val": 0.9014292212648884,
+            "n_clusters": 51
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 15.732558139534884,
+            "rate_a_ci95": [
+              4.129359300295015,
+              27.335756978774754
+            ],
+            "rate_ref": 13.534883720930232,
+            "diff": 2.1976744186046524,
+            "se": 4.07083725843211,
+            "ci95": [
+              -5.978842850698442,
+              10.374191687907746
+            ],
+            "p_val": 0.5916913137727224,
+            "n_clusters": 51
+          }
+        },
+        "simple_vs_random_after_sr30": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 116.58661025385761,
+            "rate_a_ci95": [
+              -30.951501988528364,
+              264.1247224962436
+            ],
+            "rate_ref": 28.100235995528507,
+            "diff": 88.4863742583291,
+            "se": 64.7946953740602,
+            "ci95": [
+              -41.65760155103251,
+              218.63035006769073
+            ],
+            "p_val": 0.17816353324616263,
+            "n_clusters": 51
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 14.534883720930232,
+            "rate_a_ci95": [
+              3.4817419519554367,
+              25.58802548990503
+            ],
+            "rate_ref": 14.703488372093023,
+            "diff": -0.16860465116279144,
+            "se": 4.674405162653855,
+            "ci95": [
+              -9.55742373426203,
+              9.220214431936448
+            ],
+            "p_val": 0.9713703600622963,
+            "n_clusters": 51
+          }
+        },
+        "after_sr30_1p15x_vs_actual": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 4.298136645962733,
+            "rate_a_ci95": [
+              1.261360946414189,
+              7.334912345511276
+            ],
+            "rate_ref": 2.4813895781637716,
+            "diff": 1.816747067798961,
+            "se": 1.113888177262893,
+            "ci95": [
+              -0.4205631805037302,
+              4.054057316101652
+            ],
+            "p_val": 0.10917504195163397,
+            "n_clusters": 51
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 29.337209302325583,
+            "rate_a_ci95": [
+              14.603990815141609,
+              44.07042778950956
+            ],
+            "rate_ref": 18.6046511627907,
+            "diff": 10.732558139534884,
+            "se": 6.683851768523236,
+            "ci95": [
+              -2.692353234063246,
+              24.157469513133016
+            ],
+            "p_val": 0.11462817810761816,
+            "n_clusters": 51
+          }
+        }
+      }
+    },
+    "us_cold_start_3yr_2021_2023_K48": {
+      "per_year_audit": [
+        {
+          "year": 2021,
+          "status": "evaluated",
+          "n_sites": 53,
+          "n_impaired_sites": 29,
+          "realized_budget_B_t": 301.0,
+          "total_true_eps": 637,
+          "max_affordable_sondes_at_K": 6,
+          "max_affordable_sondes_after_startup": 6,
+          "sonde_feasible": true
+        },
+        {
+          "year": 2022,
+          "status": "evaluated",
+          "n_sites": 48,
+          "n_impaired_sites": 23,
+          "realized_budget_B_t": 253.0,
+          "total_true_eps": 512,
+          "max_affordable_sondes_at_K": 5,
+          "max_affordable_sondes_after_startup": 5,
+          "sonde_feasible": true
+        },
+        {
+          "year": 2023,
+          "status": "evaluated",
+          "n_sites": 35,
+          "n_impaired_sites": 20,
+          "realized_budget_B_t": 150.0,
+          "total_true_eps": 559,
+          "max_affordable_sondes_at_K": 3,
+          "max_affordable_sondes_after_startup": 3,
+          "sonde_feasible": true
+        }
+      ],
+      "valid_years_used": [
+        2021,
+        2022,
+        2023
+      ],
+      "pooled_contrasts": {
+        "simple_vs_random_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 69.67400568181819,
+            "rate_a_ci95": [
+              -21.598901327026383,
+              160.94691269066277
+            ],
+            "rate_ref": 24.899857954545453,
+            "diff": 44.774147727272734,
+            "se": 38.914488751918974,
+            "ci95": [
+              -33.244704781876706,
+              122.79300023642217
+            ],
+            "p_val": 0.25497562331631096,
+            "n_clusters": 55
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 17.34722222222222,
+            "rate_a_ci95": [
+              4.949140191555012,
+              29.745304252889433
+            ],
+            "rate_ref": 11.559027777777779,
+            "diff": 5.788194444444443,
+            "se": 6.013346208817774,
+            "ci95": [
+              -6.267838822318483,
+              17.844227711207367
+            ],
+            "p_val": 0.3400600670838134,
+            "n_clusters": 55
+          }
+        },
+        "simple_vs_actual_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 69.67400568181819,
+            "rate_a_ci95": [
+              -21.598901327026383,
+              160.94691269066277
+            ],
+            "rate_ref": 2.840909090909091,
+            "diff": 66.8330965909091,
+            "se": 45.30018833258179,
+            "ci95": [
+              -23.988312748102388,
+              157.65450592992056
+            ],
+            "p_val": 0.14592890448509777,
+            "n_clusters": 55
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 17.34722222222222,
+            "rate_a_ci95": [
+              4.949140191555012,
+              29.745304252889433
+            ],
+            "rate_ref": 19.444444444444443,
+            "diff": -2.0972222222222214,
+            "se": 5.043127095943174,
+            "ci95": [
+              -12.208083284578674,
+              8.013638840134231
+            ],
+            "p_val": 0.6791623356408636,
+            "n_clusters": 55
+          }
+        },
+        "model_vs_random_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 85.54616477272727,
+            "rate_a_ci95": [
+              -0.3926759133322122,
+              171.48500545878676
+            ],
+            "rate_ref": 24.899857954545453,
+            "diff": 60.64630681818181,
+            "se": 35.659627246276756,
+            "ci95": [
+              -10.846941272384953,
+              132.13955490874858
+            ],
+            "p_val": 0.09475230090345743,
+            "n_clusters": 55
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 18.395833333333332,
+            "rate_a_ci95": [
+              6.498932220381029,
+              30.292734446285635
+            ],
+            "rate_ref": 11.559027777777779,
+            "diff": 6.836805555555554,
+            "se": 5.731856675366826,
+            "ci95": [
+              -4.654875175749847,
+              18.328486286860954
+            ],
+            "p_val": 0.2381729428406114,
+            "n_clusters": 55
+          }
+        },
+        "model_vs_simple_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 85.54616477272727,
+            "rate_a_ci95": [
+              -0.3926759133322122,
+              171.48500545878676
+            ],
+            "rate_ref": 69.67400568181819,
+            "diff": 15.87215909090908,
+            "se": 12.470200766974429,
+            "ci95": [
+              -9.12908814634477,
+              40.87340632816293
+            ],
+            "p_val": 0.20853934699354615,
+            "n_clusters": 55
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 18.395833333333332,
+            "rate_a_ci95": [
+              6.498932220381029,
+              30.292734446285635
+            ],
+            "rate_ref": 17.34722222222222,
+            "diff": 1.0486111111111107,
+            "se": 4.094106619955474,
+            "ci95": [
+              -7.1595784548712285,
+              9.25680067709345
+            ],
+            "p_val": 0.7988260220501693,
+            "n_clusters": 55
+          }
+        },
+        "simple_vs_random_after_sr30": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 69.72704009098662,
+            "rate_a_ci95": [
+              -21.613489549312845,
+              161.06756973128608
+            ],
+            "rate_ref": 25.227935424223023,
+            "diff": 44.4991046667636,
+            "se": 38.43491524287246,
+            "ci95": [
+              -32.558260846934814,
+              121.55647018046201
+            ],
+            "p_val": 0.2520499055483785,
+            "n_clusters": 55
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 17.29861111111111,
+            "rate_a_ci95": [
+              4.901998101544139,
+              29.695224120678084
+            ],
+            "rate_ref": 12.395833333333336,
+            "diff": 4.902777777777775,
+            "se": 5.876997378124615,
+            "ci95": [
+              -6.879892542359778,
+              16.685448097915327
+            ],
+            "p_val": 0.4078257443197819,
+            "n_clusters": 55
+          }
+        },
+        "after_sr30_1p15x_vs_actual": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 4.592613676794991,
+            "rate_a_ci95": [
+              1.9547726539552661,
+              7.230454699634715
+            ],
+            "rate_ref": 2.840909090909091,
+            "diff": 1.7517045858859,
+            "se": 0.8703696304074826,
+            "ci95": [
+              0.006718540814044438,
+              3.4966906309577555
+            ],
+            "p_val": 0.04915501119534493,
+            "n_clusters": 55
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 30.062500000000007,
+            "rate_a_ci95": [
+              17.902626724207927,
+              42.22237327579209
+            ],
+            "rate_ref": 19.444444444444443,
+            "diff": 10.618055555555564,
+            "se": 4.6853519003370305,
+            "ci95": [
+              1.2244905726973005,
+              20.01162053841383
+            ],
+            "p_val": 0.02746826422678117,
+            "n_clusters": 55
+          }
+        }
+      }
+    },
+    "uk_le_0p5km_strict_observed_H5_K40": {
+      "per_year_audit": [
+        {
+          "year": 2013,
+          "status": "no_prior_year_visits",
+          "n_sites": 1,
+          "realized_visits": 7
+        },
+        {
+          "year": 2014,
+          "status": "evaluated",
+          "n_sites": 1,
+          "n_impaired_sites": 1,
+          "realized_budget_B_t": 3.0,
+          "total_true_eps": 33,
+          "max_affordable_sondes_at_K": 0,
+          "max_affordable_sondes_after_startup": 0,
+          "sonde_feasible": false
+        },
+        {
+          "year": 2015,
+          "status": "evaluated",
+          "n_sites": 3,
+          "n_impaired_sites": 2,
+          "realized_budget_B_t": 14.0,
+          "total_true_eps": 3,
+          "max_affordable_sondes_at_K": 0,
+          "max_affordable_sondes_after_startup": 0,
+          "sonde_feasible": false
+        },
+        {
+          "year": 2016,
+          "status": "evaluated",
+          "n_sites": 2,
+          "n_impaired_sites": 0,
+          "realized_budget_B_t": 6.0,
+          "total_true_eps": 0,
+          "max_affordable_sondes_at_K": 0,
+          "max_affordable_sondes_after_startup": 0,
+          "sonde_feasible": false
+        },
+        {
+          "year": 2017,
+          "status": "evaluated",
+          "n_sites": 1,
+          "n_impaired_sites": 1,
+          "realized_budget_B_t": 2.0,
+          "total_true_eps": 1,
+          "max_affordable_sondes_at_K": 0,
+          "max_affordable_sondes_after_startup": 0,
+          "sonde_feasible": false
+        },
+        {
+          "year": 2019,
+          "status": "evaluated",
+          "n_sites": 1,
+          "n_impaired_sites": 0,
+          "realized_budget_B_t": 3.0,
+          "total_true_eps": 0,
+          "max_affordable_sondes_at_K": 0,
+          "max_affordable_sondes_after_startup": 0,
+          "sonde_feasible": false
+        },
+        {
+          "year": 2021,
+          "status": "evaluated",
+          "n_sites": 1,
+          "n_impaired_sites": 1,
+          "realized_budget_B_t": 6.0,
+          "total_true_eps": 1,
+          "max_affordable_sondes_at_K": 0,
+          "max_affordable_sondes_after_startup": 0,
+          "sonde_feasible": false
+        },
+        {
+          "year": 2022,
+          "status": "evaluated",
+          "n_sites": 1,
+          "n_impaired_sites": 1,
+          "realized_budget_B_t": 1.0,
+          "total_true_eps": 8,
+          "max_affordable_sondes_at_K": 0,
+          "max_affordable_sondes_after_startup": 0,
+          "sonde_feasible": false
+        },
+        {
+          "year": 2023,
+          "status": "evaluated",
+          "n_sites": 5,
+          "n_impaired_sites": 0,
+          "realized_budget_B_t": 44.0,
+          "total_true_eps": 0,
+          "max_affordable_sondes_at_K": 1,
+          "max_affordable_sondes_after_startup": 1,
+          "sonde_feasible": true
+        },
+        {
+          "year": 2024,
+          "status": "evaluated",
+          "n_sites": 9,
+          "n_impaired_sites": 3,
+          "realized_budget_B_t": 48.0,
+          "total_true_eps": 21,
+          "max_affordable_sondes_at_K": 1,
+          "max_affordable_sondes_after_startup": 1,
+          "sonde_feasible": true
+        }
+      ],
+      "valid_years_used": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "pooled_contrasts": {
+        "simple_vs_random_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 1.708661417322835,
+            "rate_a_ci95": [
+              -0.20995084961670907,
+              3.627273684262379
+            ],
+            "rate_ref": 2.9724409448818916,
+            "diff": -1.2637795275590566,
+            "se": 1.7465431502406794,
+            "ci95": [
+              -5.009742026069291,
+              2.482182970951177
+            ],
+            "p_val": 0.48123434058050596,
+            "n_clusters": 15
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 24.11111111111111,
+            "rate_a_ci95": [
+              -3.5340344606477814,
+              51.75625668287
+            ],
+            "rate_ref": 16.36111111111111,
+            "diff": 7.75,
+            "se": 10.322190612831129,
+            "ci95": [
+              -14.388897016550324,
+              29.888897016550324
+            ],
+            "p_val": 0.46520060129840957,
+            "n_clusters": 15
+          }
+        },
+        "simple_vs_actual_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 1.708661417322835,
+            "rate_a_ci95": [
+              -0.20995084961670907,
+              3.627273684262379
+            ],
+            "rate_ref": 1.5748031496062993,
+            "diff": 0.13385826771653564,
+            "se": 0.9196990392736695,
+            "ci95": [
+              -1.838699988608424,
+              2.1064165240414954
+            ],
+            "p_val": 0.8863547701086973,
+            "n_clusters": 15
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 24.11111111111111,
+            "rate_a_ci95": [
+              -3.5340344606477814,
+              51.75625668287
+            ],
+            "rate_ref": 22.22222222222222,
+            "diff": 1.8888888888888893,
+            "se": 14.938657857906694,
+            "ci95": [
+              -30.151345620108085,
+              33.92912339788586
+            ],
+            "p_val": 0.9011792537026899,
+            "n_clusters": 15
+          }
+        },
+        "model_vs_random_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 1.7401574803149606,
+            "rate_a_ci95": [
+              -0.17490245150579864,
+              3.6552174121357197
+            ],
+            "rate_ref": 2.9724409448818916,
+            "diff": -1.232283464566931,
+            "se": 1.7516951249741242,
+            "ci95": [
+              -4.989295849901946,
+              2.5247289207680845
+            ],
+            "p_val": 0.4932907420371464,
+            "n_clusters": 15
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 24.555555555555557,
+            "rate_a_ci95": [
+              -3.039981391149521,
+              52.15109250226064
+            ],
+            "rate_ref": 16.36111111111111,
+            "diff": 8.194444444444446,
+            "se": 10.258283464886313,
+            "ci95": [
+              -13.807385371931044,
+              30.196274260819937
+            ],
+            "p_val": 0.4377415849473363,
+            "n_clusters": 15
+          }
+        },
+        "model_vs_simple_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 1.7401574803149606,
+            "rate_a_ci95": [
+              -0.17490245150579864,
+              3.6552174121357197
+            ],
+            "rate_ref": 1.708661417322835,
+            "diff": 0.031496062992125706,
+            "se": 0.7877542028409851,
+            "ci95": [
+              -1.6580686646125204,
+              1.7210607905967719
+            ],
+            "p_val": 0.9686719802069454,
+            "n_clusters": 15
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 24.555555555555557,
+            "rate_a_ci95": [
+              -3.039981391149521,
+              52.15109250226064
+            ],
+            "rate_ref": 24.11111111111111,
+            "diff": 0.4444444444444464,
+            "se": 0.4456186722357322,
+            "ci95": [
+              -0.5113125516543591,
+              1.400201440543252
+            ],
+            "p_val": 0.3355145600754923,
+            "n_clusters": 15
+          }
+        },
+        "simple_vs_random_after_sr30": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 1.5197693574958813,
+            "rate_a_ci95": [
+              -0.2887200533590555,
+              3.328258768350818
+            ],
+            "rate_ref": 2.6317957166392096,
+            "diff": -1.1120263591433284,
+            "se": 1.596211004698098,
+            "ci95": [
+              -4.535558473127712,
+              2.311505754841055
+            ],
+            "p_val": 0.4974168070980389,
+            "n_clusters": 15
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 20.5,
+            "rate_a_ci95": [
+              -6.038375044945649,
+              47.03837504494565
+            ],
+            "rate_ref": 13.249999999999998,
+            "diff": 7.250000000000002,
+            "se": 10.689212284320082,
+            "ci95": [
+              -15.67608021173717,
+              30.176080211737172
+            ],
+            "p_val": 0.5086669671000958,
+            "n_clusters": 15
+          }
+        },
+        "after_sr30_1p15x_vs_actual": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 0.6931911402789172,
+            "rate_a_ci95": [
+              -0.7593454585059719,
+              2.145727739063806
+            ],
+            "rate_ref": 1.5748031496062993,
+            "diff": -0.8816120093273822,
+            "se": 0.8248655776211162,
+            "ci95": [
+              -2.6507727195307824,
+              0.887548700876018
+            ],
+            "p_val": 0.30324492410827997,
+            "n_clusters": 15
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 9.38888888888889,
+            "rate_a_ci95": [
+              -8.249195006177182,
+              27.02697278395496
+            ],
+            "rate_ref": 22.22222222222222,
+            "diff": -12.833333333333332,
+            "se": 10.922371854917587,
+            "ci95": [
+              -36.259491088248666,
+              10.592824421582002
+            ],
+            "p_val": 0.259608762408124,
+            "n_clusters": 15
+          }
+        }
+      }
+    },
+    "uk_le_0p5km_feasible_yrs_H5_K40": {
+      "per_year_audit": [
+        {
+          "year": 2023,
+          "status": "evaluated",
+          "n_sites": 5,
+          "n_impaired_sites": 0,
+          "realized_budget_B_t": 44.0,
+          "total_true_eps": 0,
+          "max_affordable_sondes_at_K": 1,
+          "max_affordable_sondes_after_startup": 1,
+          "sonde_feasible": true
+        },
+        {
+          "year": 2024,
+          "status": "evaluated",
+          "n_sites": 9,
+          "n_impaired_sites": 3,
+          "realized_budget_B_t": 48.0,
+          "total_true_eps": 21,
+          "max_affordable_sondes_at_K": 1,
+          "max_affordable_sondes_after_startup": 1,
+          "sonde_feasible": true
+        }
+      ],
+      "valid_years_used": [
+        2023,
+        2024
+      ],
+      "pooled_contrasts": {
+        "simple_vs_random_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 1.2826086956521743,
+            "rate_a_ci95": [
+              -0.6299955392831293,
+              3.195212930587478
+            ],
+            "rate_ref": 2.5434782608695667,
+            "diff": -1.2608695652173925,
+            "se": 1.9983906162221734,
+            "ci95": [
+              -5.7815432117731005,
+              3.2598040813383156
+            ],
+            "p_val": 0.543766201503624,
+            "n_clusters": 10
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 39.333333333333336,
+            "rate_a_ci95": [
+              -20.58453519211796,
+              99.25120185878464
+            ],
+            "rate_ref": 17.0,
+            "diff": 22.333333333333336,
+            "se": 29.87224168095304,
+            "ci95": [
+              -45.24237215407367,
+              89.90903882074034
+            ],
+            "p_val": 0.4737650066873502,
+            "n_clusters": 10
+          }
+        },
+        "simple_vs_actual_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 1.2826086956521743,
+            "rate_a_ci95": [
+              -0.6299955392831293,
+              3.195212930587478
+            ],
+            "rate_ref": 1.0869565217391304,
+            "diff": 0.1956521739130439,
+            "se": 1.247583858725727,
+            "ci95": [
+              -2.6265785882947834,
+              3.017882936120871
+            ],
+            "p_val": 0.8788445479979865,
+            "n_clusters": 10
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 39.333333333333336,
+            "rate_a_ci95": [
+              -20.58453519211796,
+              99.25120185878464
+            ],
+            "rate_ref": 33.333333333333336,
+            "diff": 6.0,
+            "se": 45.291920081747016,
+            "ci95": [
+              -96.45744142980787,
+              108.45744142980787
+            ],
+            "p_val": 0.8975239062688738,
+            "n_clusters": 10
+          }
+        },
+        "model_vs_random_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 1.25,
+            "rate_a_ci95": [
+              -0.6233530058703252,
+              3.1233530058703254
+            ],
+            "rate_ref": 2.5434782608695667,
+            "diff": -1.2934782608695667,
+            "se": 2.0700979844128087,
+            "ci95": [
+              -5.976365244003128,
+              3.3894087222639953
+            ],
+            "p_val": 0.5475889113523325,
+            "n_clusters": 10
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 38.33333333333333,
+            "rate_a_ci95": [
+              -22.286865007599992,
+              98.95353167426666
+            ],
+            "rate_ref": 17.0,
+            "diff": 21.33333333333333,
+            "se": 30.313264966377524,
+            "ci95": [
+              -47.24003613815748,
+              89.90670280482414
+            ],
+            "p_val": 0.4993822078293939,
+            "n_clusters": 10
+          }
+        },
+        "model_vs_simple_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 1.25,
+            "rate_a_ci95": [
+              -0.6233530058703252,
+              3.1233530058703254
+            ],
+            "rate_ref": 1.2826086956521743,
+            "diff": -0.03260869565217428,
+            "se": 0.8137576885083764,
+            "ci95": [
+              -1.8734564794935085,
+              1.80823908818916
+            ],
+            "p_val": 0.9689107678106343,
+            "n_clusters": 10
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 38.33333333333333,
+            "rate_a_ci95": [
+              -22.286865007599992,
+              98.95353167426666
+            ],
+            "rate_ref": 39.333333333333336,
+            "diff": -1.000000000000007,
+            "se": 0.860662965823871,
+            "ci95": [
+              -2.946954892893624,
+              0.9469548928936093
+            ],
+            "p_val": 0.27516330499918884,
+            "n_clusters": 10
+          }
+        },
+        "simple_vs_random_after_sr30": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 1.106806862202546,
+            "rate_a_ci95": [
+              -0.7901859320053379,
+              3.00379965641043
+            ],
+            "rate_ref": 2.7033757609297204,
+            "diff": -1.5965688987271744,
+            "se": 2.2533390942982425,
+            "ci95": [
+              -6.693976071107164,
+              3.5008382736528145
+            ],
+            "p_val": 0.49655381869872084,
+            "n_clusters": 10
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 33.333333333333336,
+            "rate_a_ci95": [
+              -31.565163096453837,
+              98.23182976312052
+            ],
+            "rate_ref": 11.666666666666666,
+            "diff": 21.66666666666667,
+            "se": 29.30373436503658,
+            "ci95": [
+              -44.62298592393674,
+              87.95631925727008
+            ],
+            "p_val": 0.47851502684229086,
+            "n_clusters": 10
+          }
+        },
+        "after_sr30_1p15x_vs_actual": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 0.0,
+            "rate_a_ci95": [
+              0.0,
+              0.0
+            ],
+            "rate_ref": 1.0869565217391304,
+            "diff": -1.0869565217391304,
+            "se": 1.1752883628282784,
+            "ci95": [
+              -3.745643510064496,
+              1.571730466586235
+            ],
+            "p_val": 0.37917778694438553,
+            "n_clusters": 10
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 0.0,
+            "rate_a_ci95": [
+              0.0,
+              0.0
+            ],
+            "rate_ref": 33.333333333333336,
+            "diff": -33.333333333333336,
+            "se": 28.68876552746235,
+            "ci95": [
+              -98.23182976312052,
+              31.565163096453837
+            ],
+            "p_val": 0.27516330499919195,
+            "n_clusters": 10
+          }
+        }
+      }
+    },
+    "uk_le_0p25km_strict_observed_H5_K40": {
+      "per_year_audit": [
+        {
+          "year": 2013,
+          "status": "no_prior_year_visits",
+          "n_sites": 1,
+          "realized_visits": 7
+        },
+        {
+          "year": 2014,
+          "status": "evaluated",
+          "n_sites": 1,
+          "n_impaired_sites": 1,
+          "realized_budget_B_t": 3.0,
+          "total_true_eps": 33,
+          "max_affordable_sondes_at_K": 0,
+          "max_affordable_sondes_after_startup": 0,
+          "sonde_feasible": false
+        },
+        {
+          "year": 2015,
+          "status": "evaluated",
+          "n_sites": 3,
+          "n_impaired_sites": 2,
+          "realized_budget_B_t": 14.0,
+          "total_true_eps": 3,
+          "max_affordable_sondes_at_K": 0,
+          "max_affordable_sondes_after_startup": 0,
+          "sonde_feasible": false
+        },
+        {
+          "year": 2016,
+          "status": "evaluated",
+          "n_sites": 2,
+          "n_impaired_sites": 0,
+          "realized_budget_B_t": 6.0,
+          "total_true_eps": 0,
+          "max_affordable_sondes_at_K": 0,
+          "max_affordable_sondes_after_startup": 0,
+          "sonde_feasible": false
+        },
+        {
+          "year": 2017,
+          "status": "evaluated",
+          "n_sites": 1,
+          "n_impaired_sites": 1,
+          "realized_budget_B_t": 2.0,
+          "total_true_eps": 1,
+          "max_affordable_sondes_at_K": 0,
+          "max_affordable_sondes_after_startup": 0,
+          "sonde_feasible": false
+        },
+        {
+          "year": 2019,
+          "status": "evaluated",
+          "n_sites": 1,
+          "n_impaired_sites": 0,
+          "realized_budget_B_t": 3.0,
+          "total_true_eps": 0,
+          "max_affordable_sondes_at_K": 0,
+          "max_affordable_sondes_after_startup": 0,
+          "sonde_feasible": false
+        },
+        {
+          "year": 2021,
+          "status": "evaluated",
+          "n_sites": 1,
+          "n_impaired_sites": 1,
+          "realized_budget_B_t": 6.0,
+          "total_true_eps": 1,
+          "max_affordable_sondes_at_K": 0,
+          "max_affordable_sondes_after_startup": 0,
+          "sonde_feasible": false
+        },
+        {
+          "year": 2022,
+          "status": "evaluated",
+          "n_sites": 1,
+          "n_impaired_sites": 1,
+          "realized_budget_B_t": 1.0,
+          "total_true_eps": 8,
+          "max_affordable_sondes_at_K": 0,
+          "max_affordable_sondes_after_startup": 0,
+          "sonde_feasible": false
+        },
+        {
+          "year": 2023,
+          "status": "evaluated",
+          "n_sites": 4,
+          "n_impaired_sites": 0,
+          "realized_budget_B_t": 20.0,
+          "total_true_eps": 0,
+          "max_affordable_sondes_at_K": 0,
+          "max_affordable_sondes_after_startup": 0,
+          "sonde_feasible": false
+        },
+        {
+          "year": 2024,
+          "status": "evaluated",
+          "n_sites": 6,
+          "n_impaired_sites": 2,
+          "realized_budget_B_t": 33.0,
+          "total_true_eps": 17,
+          "max_affordable_sondes_at_K": 0,
+          "max_affordable_sondes_after_startup": 0,
+          "sonde_feasible": false
+        }
+      ],
+      "valid_years_used": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "pooled_contrasts": {
+        "simple_vs_random_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 2.272727272727273,
+            "rate_a_ci95": [
+              -0.9344184248814797,
+              5.479872970336025
+            ],
+            "rate_ref": 2.272727272727273,
+            "diff": 0.0,
+            "se": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_val": 1.0,
+            "n_clusters": 12
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 25.0,
+            "rate_a_ci95": [
+              -7.127461685872277,
+              57.12746168587228
+            ],
+            "rate_ref": 25.0,
+            "diff": 0.0,
+            "se": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_val": 1.0,
+            "n_clusters": 12
+          }
+        },
+        "simple_vs_actual_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 2.272727272727273,
+            "rate_a_ci95": [
+              -0.9344184248814797,
+              5.479872970336025
+            ],
+            "rate_ref": 2.272727272727273,
+            "diff": 0.0,
+            "se": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_val": 1.0,
+            "n_clusters": 12
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 25.0,
+            "rate_a_ci95": [
+              -7.127461685872277,
+              57.12746168587228
+            ],
+            "rate_ref": 25.0,
+            "diff": 0.0,
+            "se": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_val": 1.0,
+            "n_clusters": 12
+          }
+        },
+        "model_vs_random_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 2.272727272727273,
+            "rate_a_ci95": [
+              -0.9344184248814797,
+              5.479872970336025
+            ],
+            "rate_ref": 2.272727272727273,
+            "diff": 0.0,
+            "se": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_val": 1.0,
+            "n_clusters": 12
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 25.0,
+            "rate_a_ci95": [
+              -7.127461685872277,
+              57.12746168587228
+            ],
+            "rate_ref": 25.0,
+            "diff": 0.0,
+            "se": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_val": 1.0,
+            "n_clusters": 12
+          }
+        },
+        "model_vs_simple_agency": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 2.272727272727273,
+            "rate_a_ci95": [
+              -0.9344184248814797,
+              5.479872970336025
+            ],
+            "rate_ref": 2.272727272727273,
+            "diff": 0.0,
+            "se": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_val": 1.0,
+            "n_clusters": 12
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 25.0,
+            "rate_a_ci95": [
+              -7.127461685872277,
+              57.12746168587228
+            ],
+            "rate_ref": 25.0,
+            "diff": 0.0,
+            "se": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "p_val": 1.0,
+            "n_clusters": 12
+          }
+        },
+        "simple_vs_random_after_sr30": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 1.0205314009661839,
+            "rate_a_ci95": [
+              -1.0581190176182353,
+              3.099181819550603
+            ],
+            "rate_ref": 1.0748792270531402,
+            "diff": -0.05434782608695632,
+            "se": 0.0502944597613623,
+            "ci95": [
+              -0.1650451856565408,
+              0.05634953348262817
+            ],
+            "p_val": 0.30300053788103787,
+            "n_clusters": 12
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 10.5625,
+            "rate_a_ci95": [
+              -9.570776967289646,
+              30.695776967289646
+            ],
+            "rate_ref": 11.125,
+            "diff": -0.5625,
+            "se": 0.48713928962874675,
+            "ci95": [
+              -1.6346863473704543,
+              0.5096863473704543
+            ],
+            "p_val": 0.27268168595501807,
+            "n_clusters": 12
+          }
+        },
+        "after_sr30_1p15x_vs_actual": {
+          "ep_per_100_paid_cr1": {
+            "rate_a": 1.0205314009661839,
+            "rate_a_ci95": [
+              -1.0581190176182353,
+              3.099181819550603
+            ],
+            "rate_ref": 2.272727272727273,
+            "diff": -1.252195871761089,
+            "se": 1.172521901085581,
+            "ci95": [
+              -3.832899175932889,
+              1.328507432410711
+            ],
+            "p_val": 0.3084195409928039,
+            "n_clusters": 12
+          },
+          "impaired_cov_cr1": {
+            "rate_a": 10.5625,
+            "rate_a_ci95": [
+              -9.570776967289646,
+              30.695776967289646
+            ],
+            "rate_ref": 25.0,
+            "diff": -14.4375,
+            "se": 12.357544076255236,
+            "ci95": [
+              -41.636271127016116,
+              12.761271127016112
+            ],
+            "p_val": 0.26737749591642723,
+            "n_clusters": 12
+          }
+        }
+      }
+    },
+    "uk_le_0p25km_feasible_yrs_H5_K40": {
+      "valid_years_used": [],
+      "empirical_reason_zero_sondes": "Across all 10 co-located calendar years in England EA WQA <=0.25 km, maximum eligible realized annual visit budget B_t is 33 visits (< K=40 day-eq); therefore funding even 1 continuous sonde is strictly infeasible under zero-slack observed-visit accounting."
+    }
+  },
+  "v7_preserved_us_k_band": {
+    "K24": {
+      "label": "Low-fouling/lower-capex scenario (K=24)",
+      "sondes_funded_2022_2023": 16,
+      "actual_ep_per_100": 2.48,
+      "random_ep_per_100": 49.86,
+      "simple_ep_per_100": 150.99,
+      "model_ep_per_100": 171.8,
+      "simple_vs_random_cr1": {
+        "rate_a": 150.99007444168737,
+        "rate_a_ci95": [
+          -14.558211805005527,
+          316.5383606883803
+        ],
+        "rate_ref": 49.85669975186103,
+        "diff": 101.13337468982634,
+        "se": 66.23164472980116,
+        "ci95": [
+          -31.896798841636112,
+          234.1635482212888
+        ],
+        "p_val": 0.13307148729051965,
+        "n_clusters": 51
+      }
+    },
+    "K32": {
+      "label": "Moderate-maintenance scenario (K=32)",
+      "sondes_funded_2022_2023": 11,
+      "actual_ep_per_100": 2.48,
+      "random_ep_per_100": 33.42,
+      "simple_ep_per_100": 134.38,
+      "model_ep_per_100": 167.71,
+      "simple_vs_random_cr1": {
+        "rate_a": 134.3771712158809,
+        "rate_a_ci95": [
+          -22.448711322935054,
+          291.20305375469684
+        ],
+        "rate_ref": 33.424317617865974,
+        "diff": 100.95285359801494,
+        "se": 68.33241343421719,
+        "ci95": [
+          -36.296838057118435,
+          238.20254525314832
+        ],
+        "p_val": 0.1458457317485622,
+        "n_clusters": 51
+      }
+    },
+    "K48": {
+      "label": "3-yr capital amortization scenario (K=48)",
+      "sondes_funded_2022_2023": 8,
+      "actual_ep_per_100": 2.48,
+      "random_ep_per_100": 27.14,
+      "simple_ep_per_100": 119.22,
+      "model_ep_per_100": 146.97,
+      "simple_vs_random_cr1": {
+        "rate_a": 119.22208436724567,
+        "rate_a_ci95": [
+          -26.582757299325422,
+          265.0269260338168
+        ],
+        "rate_ref": 27.144540942928046,
+        "diff": 92.07754342431762,
+        "se": 64.28480492296995,
+        "ci95": [
+          -37.042287273333514,
+          221.19737412196878
+        ],
+        "p_val": 0.15826974406610117,
+        "n_clusters": 51
+      }
+    },
+    "K60": {
+      "label": "High-fouling biweekly-service scenario (K=60)",
+      "sondes_funded_2022_2023": 6,
+      "actual_ep_per_100": 2.48,
+      "random_ep_per_100": 18.81,
+      "simple_ep_per_100": 116.0,
+      "model_ep_per_100": 118.97,
+      "simple_vs_random_cr1": {
+        "rate_a": 116.0,
+        "rate_a_ci95": [
+          -20.548568341578772,
+          252.54856834157877
+        ],
+        "rate_ref": 18.81389578163772,
+        "diff": 97.18610421836229,
+        "se": 62.67366694755246,
+        "ci95": [
+          -28.697660617912476,
+          223.06986905463705
+        ],
+        "p_val": 0.1272882465899814,
+        "n_clusters": 51
+      }
+    }
+  },
+  "v7_preserved_england_per_year_audit": {
+    "le_0p5km": [
+      {
+        "year": 2013,
+        "total_active_sites": 1,
+        "total_visits": 7,
+        "elig_sites_with_prior": 0,
+        "elig_realized_visits_B_t": 0,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 0,
+        "actual_det_eps_in_elig": 0,
+        "reason_if_no_sonde": "no_prior_year_co_located_sites"
+      },
+      {
+        "year": 2014,
+        "total_active_sites": 4,
+        "total_visits": 14,
+        "elig_sites_with_prior": 1,
+        "elig_realized_visits_B_t": 3,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 33,
+        "actual_det_eps_in_elig": 0,
+        "reason_if_no_sonde": "infeasible_at_K40_budget_3_lt_40"
+      },
+      {
+        "year": 2015,
+        "total_active_sites": 3,
+        "total_visits": 14,
+        "elig_sites_with_prior": 3,
+        "elig_realized_visits_B_t": 14,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 3,
+        "actual_det_eps_in_elig": 1,
+        "reason_if_no_sonde": "infeasible_at_K40_budget_14_lt_40"
+      },
+      {
+        "year": 2016,
+        "total_active_sites": 2,
+        "total_visits": 6,
+        "elig_sites_with_prior": 2,
+        "elig_realized_visits_B_t": 6,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 0,
+        "actual_det_eps_in_elig": 0,
+        "reason_if_no_sonde": "infeasible_at_K40_budget_6_lt_40"
+      },
+      {
+        "year": 2017,
+        "total_active_sites": 1,
+        "total_visits": 2,
+        "elig_sites_with_prior": 1,
+        "elig_realized_visits_B_t": 2,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 1,
+        "actual_det_eps_in_elig": 0,
+        "reason_if_no_sonde": "infeasible_at_K40_budget_2_lt_40"
+      },
+      {
+        "year": 2019,
+        "total_active_sites": 4,
+        "total_visits": 10,
+        "elig_sites_with_prior": 1,
+        "elig_realized_visits_B_t": 3,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 0,
+        "actual_det_eps_in_elig": 0,
+        "reason_if_no_sonde": "infeasible_at_K40_budget_3_lt_40"
+      },
+      {
+        "year": 2021,
+        "total_active_sites": 1,
+        "total_visits": 6,
+        "elig_sites_with_prior": 1,
+        "elig_realized_visits_B_t": 6,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 1,
+        "actual_det_eps_in_elig": 0,
+        "reason_if_no_sonde": "infeasible_at_K40_budget_6_lt_40"
+      },
+      {
+        "year": 2022,
+        "total_active_sites": 6,
+        "total_visits": 39,
+        "elig_sites_with_prior": 1,
+        "elig_realized_visits_B_t": 1,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 8,
+        "actual_det_eps_in_elig": 0,
+        "reason_if_no_sonde": "infeasible_at_K40_budget_1_lt_40"
+      },
+      {
+        "year": 2023,
+        "total_active_sites": 10,
+        "total_visits": 66,
+        "elig_sites_with_prior": 5,
+        "elig_realized_visits_B_t": 44,
+        "affordable_sondes_at_K40": 1,
+        "true_eps_in_elig": 0,
+        "actual_det_eps_in_elig": 0,
+        "reason_if_no_sonde": "feasible_ge1_sonde"
+      },
+      {
+        "year": 2024,
+        "total_active_sites": 13,
+        "total_visits": 65,
+        "elig_sites_with_prior": 9,
+        "elig_realized_visits_B_t": 48,
+        "affordable_sondes_at_K40": 1,
+        "true_eps_in_elig": 21,
+        "actual_det_eps_in_elig": 1,
+        "reason_if_no_sonde": "feasible_ge1_sonde"
+      }
+    ],
+    "le_0p25km": [
+      {
+        "year": 2013,
+        "total_active_sites": 1,
+        "total_visits": 7,
+        "elig_sites_with_prior": 0,
+        "elig_realized_visits_B_t": 0,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 0,
+        "actual_det_eps_in_elig": 0,
+        "reason_if_no_sonde": "no_prior_year_co_located_sites"
+      },
+      {
+        "year": 2014,
+        "total_active_sites": 4,
+        "total_visits": 14,
+        "elig_sites_with_prior": 1,
+        "elig_realized_visits_B_t": 3,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 33,
+        "actual_det_eps_in_elig": 0,
+        "reason_if_no_sonde": "infeasible_at_K40_budget_3_lt_40"
+      },
+      {
+        "year": 2015,
+        "total_active_sites": 3,
+        "total_visits": 14,
+        "elig_sites_with_prior": 3,
+        "elig_realized_visits_B_t": 14,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 3,
+        "actual_det_eps_in_elig": 1,
+        "reason_if_no_sonde": "infeasible_at_K40_budget_14_lt_40"
+      },
+      {
+        "year": 2016,
+        "total_active_sites": 2,
+        "total_visits": 6,
+        "elig_sites_with_prior": 2,
+        "elig_realized_visits_B_t": 6,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 0,
+        "actual_det_eps_in_elig": 0,
+        "reason_if_no_sonde": "infeasible_at_K40_budget_6_lt_40"
+      },
+      {
+        "year": 2017,
+        "total_active_sites": 1,
+        "total_visits": 2,
+        "elig_sites_with_prior": 1,
+        "elig_realized_visits_B_t": 2,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 1,
+        "actual_det_eps_in_elig": 0,
+        "reason_if_no_sonde": "infeasible_at_K40_budget_2_lt_40"
+      },
+      {
+        "year": 2019,
+        "total_active_sites": 4,
+        "total_visits": 9,
+        "elig_sites_with_prior": 1,
+        "elig_realized_visits_B_t": 3,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 0,
+        "actual_det_eps_in_elig": 0,
+        "reason_if_no_sonde": "infeasible_at_K40_budget_3_lt_40"
+      },
+      {
+        "year": 2021,
+        "total_active_sites": 1,
+        "total_visits": 6,
+        "elig_sites_with_prior": 1,
+        "elig_realized_visits_B_t": 6,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 1,
+        "actual_det_eps_in_elig": 0,
+        "reason_if_no_sonde": "infeasible_at_K40_budget_6_lt_40"
+      },
+      {
+        "year": 2022,
+        "total_active_sites": 5,
+        "total_visits": 20,
+        "elig_sites_with_prior": 1,
+        "elig_realized_visits_B_t": 1,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 8,
+        "actual_det_eps_in_elig": 0,
+        "reason_if_no_sonde": "infeasible_at_K40_budget_1_lt_40"
+      },
+      {
+        "year": 2023,
+        "total_active_sites": 7,
+        "total_visits": 34,
+        "elig_sites_with_prior": 4,
+        "elig_realized_visits_B_t": 20,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 0,
+        "actual_det_eps_in_elig": 0,
+        "reason_if_no_sonde": "infeasible_at_K40_budget_20_lt_40"
+      },
+      {
+        "year": 2024,
+        "total_active_sites": 10,
+        "total_visits": 50,
+        "elig_sites_with_prior": 6,
+        "elig_realized_visits_B_t": 33,
+        "affordable_sondes_at_K40": 0,
+        "true_eps_in_elig": 17,
+        "actual_det_eps_in_elig": 1,
+        "reason_if_no_sonde": "infeasible_at_K40_budget_33_lt_40"
+      }
+    ]
+  }
+}

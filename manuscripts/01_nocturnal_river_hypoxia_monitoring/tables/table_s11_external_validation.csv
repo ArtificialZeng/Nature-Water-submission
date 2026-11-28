@@ -1,0 +1,5 @@
+validation_cohort,n_loro_sites,n_common_nights,loro_gain_before_sr_vs_1430_pp,loro_gain_ci_lo,loro_gain_ci_hi,n_itt_enrolled_sy,n_itt_zero_day_dark,n_spatial_clusters,grab_agency_ep_100,grab_after_sr30_ep_100,random_20_ep_100,simple_history_20_ep_100,composite_20_ep_100,simple_vs_random_diff,by_or_primary_ci_lo,by_or_primary_ci_hi,spatial_basin_ci_lo,spatial_basin_ci_hi,spatial_ci_spans_zero,composite_vs_simple_diff
+USGS 2025 Approved (Retrospective Replay),122,20032,48.08,34.24,61.92,133,12,17,2.56,3.21,14.4,44.77,44.74,30.37,13.26,47.49,13.26,47.49,False,-0.03
+USGS 2026 Provisional (Retrospective Replay),114,19298,48.13,32.05,64.2,122,8,17,2.63,3.7,17.41,41.41,40.0,24.0,6.46,41.54,6.46,41.54,False,-1.41
+England EA 2026 (Retrospective Replay),24,4029,51.83,20.76,82.9,25,1,15,2.65,3.36,14.07,42.32,45.8,28.25,-3.95,60.45,-3.95,60.45,True,3.47
+90 Non-Overlapping USGS Reaches (2022-2025),90,51118,37.98,21.88,54.07,248,7,16,2.47,3.02,13.43,36.78,36.32,23.35,14.91,31.79,9.2,37.48,False,-0.46

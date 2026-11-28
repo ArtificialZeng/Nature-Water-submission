@@ -1,0 +1,149 @@
+{
+  "generated_utc": "2026-11-28T13:28:39.902525+00:00",
+  "package_root": "D:\\AI_Science\\antigravity\\d4_v8_presubmission_package_20261128",
+  "scientific_review_status": "D4_v8_PASSED_Nature_Water_Analysis",
+  "prior_versions_immutability_checks": {
+    "v5_manuscript_pdf": {
+      "path": "D:\\AI_Science\\antigravity\\d4_boost_nocturnal_river_hypoxia_20261125\\manuscript_d4_boost.pdf",
+      "bytes": 2227059,
+      "sha256": "fa232d98697dd01054a985aca99cd2c76f8834500f48ebdc72ac092c388fe7fe",
+      "matches_exact_pinned_sha": true
+    },
+    "v6_manuscript_pdf": {
+      "path": "D:\\AI_Science\\antigravity\\d4_v6_nature_water_20261128\\manuscript_d4_v6_nature_water.pdf",
+      "bytes": 2482136,
+      "sha256": "c40aebf1f375108132d155e1ff8dd74ecc40afcd17b29ce3bc05fbcd9a27e372",
+      "matches_exact_pinned_sha": true
+    },
+    "v7_manuscript_pdf": {
+      "path": "D:\\AI_Science\\antigravity\\d4_v7_nature_water_20261128\\manuscript_d4_v7_nature_water.pdf",
+      "bytes": 2639788,
+      "sha256": "8e7f2609a79b8c00a855d2b94d41f24e31914cb30634f71bc6b1a657f35b66b5",
+      "matches_exact_pinned_sha": true
+    },
+    "v8_manuscript_pdf": {
+      "path": "D:\\AI_Science\\antigravity\\d4_v8_nature_water_20261128\\manuscript_d4_v8_nature_water.pdf",
+      "bytes": 2733702,
+      "sha256": "2ea80801435e1227418359abf982b55f0ba0931371cf136186191883d71f6a04",
+      "matches_exact_pinned_sha": true
+    },
+    "v8_supplementary_pdf": {
+      "path": "D:\\AI_Science\\antigravity\\d4_v8_nature_water_20261128\\supplementary_d4_v8_nature_water.pdf",
+      "bytes": 3348701,
+      "sha256": "82a67477687ca0a4c6653c7f6f47f9163237fa01928327fba207214606c3bd95",
+      "matches_exact_pinned_sha": true
+    },
+    "v8_reporting_summary_pdf": {
+      "path": "D:\\AI_Science\\antigravity\\d4_v8_nature_water_20261128\\REPORTING_SUMMARY_OFFICIAL_D4_v8.pdf",
+      "bytes": 270215,
+      "sha256": "2399496e9ed17ccd48ad2ac72c6bb57c4dae9a42317892eace2a7ca296fa02f8",
+      "matches_exact_pinned_sha": true
+    },
+    "v8_cover_letter_pdf": {
+      "path": "D:\\AI_Science\\antigravity\\d4_v8_nature_water_20261128\\COVER_LETTER_D4_v8_NATURE_WATER.pdf",
+      "bytes": 160457,
+      "sha256": "16b8af6be4938a4568dcb4d80d115734f81308a1915dc62a80d16fea8f446a22",
+      "matches_exact_pinned_sha": true
+    },
+    "v8_sha256sums_json": {
+      "path": "D:\\AI_Science\\antigravity\\d4_v8_nature_water_20261128\\SHA256SUMS.json",
+      "bytes": 9813,
+      "sha256": "ede9280f41ec1c260c7bdcee6000643a487d09effa46bc3fcc2f8775a266e3e2",
+      "matches_exact_pinned_sha": true
+    }
+  },
+  "official_reference_form_check": {
+    "path": "D:\\AI_Science\\antigravity\\d4_v8_presubmission_package_20261128\\official_reference_forms\\nr-reporting-summary-flat.pdf",
+    "rel_path": "official_reference_forms/nr-reporting-summary-flat.pdf",
+    "source_url": "https://www.nature.com/documents/nr-reporting-summary-flat.pdf",
+    "pages": 7,
+    "bytes": 437072,
+    "sha256": "5ab917d5dd2ad4c2f6ed5067d43119e3235095cde9a46488b2972e5c89a19fd6"
+  },
+  "reviewer_zip_summary": {
+    "filename": "D4_v8_NatureWater_Reviewer_Reproducibility_Package.zip",
+    "bytes": 175733,
+    "sha256": "eafe3c5f97a165a5363b59f63910053b706943d6f8e6310c0c7b2a52536ce02c",
+    "n_total_files_in_zip": 28,
+    "n_hashed_content_files": 27
+  },
+  "n_files_hashed": 19,
+  "files": {
+    "COVER_LETTER_D4_v8_NATURE_WATER_FINAL.md": {
+      "bytes": 9868,
+      "sha256": "f61981ceaeace366360796d431f7b3c67c98d6e0f9abce3a9ea8416ec70bc3c0"
+    },
+    "COVER_LETTER_D4_v8_NATURE_WATER_FINAL.pdf": {
+      "bytes": 219741,
+      "sha256": "e8f9253b50f4a7a1f850047e3a36f2b62458e375690d499b9879fb50d883f3c3"
+    },
+    "D4_v8_NatureWater_Reviewer_Reproducibility_Package.zip": {
+      "bytes": 175733,
+      "sha256": "eafe3c5f97a165a5363b59f63910053b706943d6f8e6310c0c7b2a52536ce02c"
+    },
+    "PRESUBMISSION_PACKAGE_NOTES_D4_v8.md": {
+      "bytes": 5312,
+      "sha256": "be69ebd1d17fe397930842d7477bd47e5e6c4f5aa080afd030eb67575cf3c41e"
+    },
+    "REPORTING_SUMMARY_DRAFT_D4_v8_final.md": {
+      "bytes": 17063,
+      "sha256": "c02545aeaab0e47b15ed94f161e94ea631ac338831b171fd7034b18fd560f34e"
+    },
+    "REPORTING_SUMMARY_DRAFT_D4_v8_final.pdf": {
+      "bytes": 296807,
+      "sha256": "ea606e1e56499850702d233eee24a825ba03462f488b487485fb3b2805e68b86"
+    },
+    "SUBMISSION_PACKAGE_MANIFEST.md": {
+      "bytes": 10784,
+      "sha256": "808269501db5e4709a23685caa29da3e003324d183d4a7df81af81b76631502a"
+    },
+    "audit_renders/cover_letter_final_p01.png": {
+      "bytes": 498553,
+      "sha256": "b16c1930d56c09fdeecece1416ce2e618413ade540461c43ca3053fc50a91bd4"
+    },
+    "audit_renders/cover_letter_final_p02.png": {
+      "bytes": 359088,
+      "sha256": "3a47f1ccd44aafb485af12756e02d9ade4bfb2b85c75d575503b07602454d03c"
+    },
+    "audit_renders/manuscript_final_p01.png": {
+      "bytes": 464990,
+      "sha256": "511add5c13ad115bc0646db2e6c7673937c84c6c021141fc68e11158e238fb1b"
+    },
+    "audit_renders/reporting_summary_draft_p01.png": {
+      "bytes": 483633,
+      "sha256": "9017ff869c3f699f8fce46531e8472cf2d743c89a0ccf70467e4d7c818daa905"
+    },
+    "manuscript_d4_v8_nature_water_final.md": {
+      "bytes": 62980,
+      "sha256": "dc7d423f8798181538d8848c8f69b16739fbb6399c390571d3562598a28b9d3e"
+    },
+    "manuscript_d4_v8_nature_water_final.pdf": {
+      "bytes": 2739146,
+      "sha256": "1e38d9b7bcd6c90deb04ec360d8b4a4ad2fe8d4c71a31d5ef4b2b5f3bd1c1b06"
+    },
+    "official_reference_forms/nr-reporting-summary-flat.pdf": {
+      "bytes": 437072,
+      "sha256": "5ab917d5dd2ad4c2f6ed5067d43119e3235095cde9a46488b2972e5c89a19fd6"
+    },
+    "reviewer_reproducibility_package_staged/D4_v8_NatureWater_Reviewer_Reproducibility_Package/SHA256SUMS_REVIEWER.json": {
+      "bytes": 4795,
+      "sha256": "b1774d69f85403da7e11b6a125db17eb39a79eb0c89e86db47f6b5c748757413"
+    },
+    "scripts/build_presubmission_package.py": {
+      "bytes": 79411,
+      "sha256": "b78b97d040e1f8f8f3888e2f8c0e8d24e8a2864f97865bf0c9e244abb5d1268c"
+    },
+    "supplementary_d4_v8_nature_water_final.md": {
+      "bytes": 66634,
+      "sha256": "e155ac39753fd6d36e15965549513ffda26de4e9929c3ef3f6a7d53978310132"
+    },
+    "supplementary_d4_v8_nature_water_final.pdf": {
+      "bytes": 3355243,
+      "sha256": "47a22be4e50382be26a5f7f570bb6f50be3c983bd6e6cf969122e2fa04791035"
+    },
+    "tests/test_d4_v8_presubmission_package.py": {
+      "bytes": 14182,
+      "sha256": "dde3dd3f2f88ec4a59a1f12330bd48bfcfc1715a62bb1798a8accf152eda1f9e"
+    }
+  }
+}

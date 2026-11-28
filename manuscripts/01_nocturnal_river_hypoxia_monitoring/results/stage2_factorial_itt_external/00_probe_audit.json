@@ -1,0 +1,474 @@
+{
+  "station_year_matrix": {
+    "USGS": {
+      "n_sites": 139,
+      "ever_active_prior_post_min_eval": {
+        "total_sy": 409,
+        "ge60_days": 399,
+        "partial_1_59_days": 1,
+        "zero_days_dark": 9
+      },
+      "active_in_prev_yr_post_min_eval": {
+        "total_sy": 406,
+        "ge60_days": 398,
+        "partial_1_59_days": 1,
+        "zero_days_dark": 7
+      }
+    },
+    "EA": {
+      "n_sites": 65,
+      "ever_active_prior_post_min_eval": {
+        "total_sy": 298,
+        "ge60_days": 127,
+        "partial_1_59_days": 3,
+        "zero_days_dark": 168
+      },
+      "active_in_prev_yr_post_min_eval": {
+        "total_sy": 159,
+        "ge60_days": 124,
+        "partial_1_59_days": 3,
+        "zero_days_dark": 32
+      }
+    }
+  },
+  "wqp_uk_wqa_colocation": {
+    "us_wqp_iv139_clean": {
+      "n_rows": 907,
+      "n_sites": 61,
+      "n_site_solar_days": 786,
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "by_year_site_days": {
+        "2021": 319,
+        "2022": 297,
+        "2023": 170
+      }
+    },
+    "uk_ea_wqa_spatial_colocation": {
+      "le_0.25km": {
+        "n_cont_stations_matched": 22,
+        "n_wqa_points": 26,
+        "n_wqa_visits": 894
+      },
+      "le_0.5km": {
+        "n_cont_stations_matched": 33,
+        "n_wqa_points": 43,
+        "n_wqa_visits": 1206
+      },
+      "le_1.0km": {
+        "n_cont_stations_matched": 44,
+        "n_wqa_points": 83,
+        "n_wqa_visits": 2012
+      },
+      "le_2.0km": {
+        "n_cont_stations_matched": 60,
+        "n_wqa_points": 184,
+        "n_wqa_visits": 4529
+      }
+    }
+  },
+  "neon_probe": {
+    "n_total_neon_wq_sites": 34,
+    "n_stream_river_sites": 28,
+    "excluded_lake_pond_sites": {
+      "BARC": "Lake Barco NEON",
+      "CRAM": "Crampton Lake NEON",
+      "LIRO": "Little Rock Lake NEON",
+      "PRLA": "Prairie Lake NEON",
+      "SUGG": "Lake Suggs NEON",
+      "TOOK": "Toolik Lake NEON"
+    },
+    "streams": [
+      {
+        "siteCode": "ARIK",
+        "siteName": "Arikaree River NEON",
+        "domainCode": "D10",
+        "stateCode": "CO",
+        "lat": 39.758206,
+        "lon": -102.447148,
+        "siteType": "CORE",
+        "n_months_total": 128,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "BIGC",
+        "siteName": "Upper Big Creek NEON",
+        "domainCode": "D17",
+        "stateCode": "CA",
+        "lat": 37.059719,
+        "lon": -119.257549,
+        "siteType": "GRADIENT",
+        "n_months_total": 102,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "BLDE",
+        "siteName": "Blacktail Deer Creek NEON",
+        "domainCode": "D12",
+        "stateCode": "WY",
+        "lat": 44.95011,
+        "lon": -110.58715,
+        "siteType": "CORE",
+        "n_months_total": 98,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "BLUE",
+        "siteName": "Blue River NEON",
+        "domainCode": "D11",
+        "stateCode": "OK",
+        "lat": 34.444218,
+        "lon": -96.624201,
+        "siteType": "GRADIENT",
+        "n_months_total": 98,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "BLWA",
+        "siteName": "Black Warrior River NEON",
+        "domainCode": "D08",
+        "stateCode": "AL",
+        "lat": 32.541529,
+        "lon": -87.798151,
+        "siteType": "GRADIENT",
+        "n_months_total": 86,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "CARI",
+        "siteName": "Caribou Creek NEON",
+        "domainCode": "D19",
+        "stateCode": "AK",
+        "lat": 65.153224,
+        "lon": -147.503973,
+        "siteType": "CORE",
+        "n_months_total": 76,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "COMO",
+        "siteName": "Como Creek NEON",
+        "domainCode": "D13",
+        "stateCode": "CO",
+        "lat": 40.034962,
+        "lon": -105.544164,
+        "siteType": "CORE",
+        "n_months_total": 114,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "CUPE",
+        "siteName": "R\u00edo Cupeyes NEON",
+        "domainCode": "D04",
+        "stateCode": "PR",
+        "lat": 18.11352,
+        "lon": -66.98676,
+        "siteType": "CORE",
+        "n_months_total": 102,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "FLNT",
+        "siteName": "Flint River NEON",
+        "domainCode": "D03",
+        "stateCode": "GA",
+        "lat": 31.185424,
+        "lon": -84.437403,
+        "siteType": "GRADIENT",
+        "n_months_total": 105,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "GUIL",
+        "siteName": "R\u00edo Yahuecas NEON",
+        "domainCode": "D04",
+        "stateCode": "PR",
+        "lat": 18.17406,
+        "lon": -66.79868,
+        "siteType": "GRADIENT",
+        "n_months_total": 102,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "HOPB",
+        "siteName": "Lower Hop Brook NEON",
+        "domainCode": "D01",
+        "stateCode": "MA",
+        "lat": 42.471941,
+        "lon": -72.329526,
+        "siteType": "CORE",
+        "n_months_total": 112,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "KING",
+        "siteName": "Kings Creek NEON",
+        "domainCode": "D06",
+        "stateCode": "KS",
+        "lat": 39.105061,
+        "lon": -96.603829,
+        "siteType": "CORE",
+        "n_months_total": 122,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "LECO",
+        "siteName": "LeConte Creek NEON",
+        "domainCode": "D07",
+        "stateCode": "TN",
+        "lat": 35.690428,
+        "lon": -83.50379,
+        "siteType": "GRADIENT",
+        "n_months_total": 115,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "LEWI",
+        "siteName": "Lewis Run NEON",
+        "domainCode": "D02",
+        "stateCode": "VA",
+        "lat": 39.095637,
+        "lon": -77.983216,
+        "siteType": "GRADIENT",
+        "n_months_total": 114,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "MART",
+        "siteName": "Martha Creek NEON",
+        "domainCode": "D16",
+        "stateCode": "WA",
+        "lat": 45.790835,
+        "lon": -121.933788,
+        "siteType": "CORE",
+        "n_months_total": 106,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "MAYF",
+        "siteName": "Mayfield Creek NEON",
+        "domainCode": "D08",
+        "stateCode": "AL",
+        "lat": 32.960365,
+        "lon": -87.407688,
+        "siteType": "CORE",
+        "n_months_total": 128,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "MCDI",
+        "siteName": "McDiffett Creek NEON",
+        "domainCode": "D06",
+        "stateCode": "KS",
+        "lat": 38.945861,
+        "lon": -96.443022,
+        "siteType": "GRADIENT",
+        "n_months_total": 110,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "MCRA",
+        "siteName": "McRae Creek NEON",
+        "domainCode": "D16",
+        "stateCode": "OR",
+        "lat": 44.259598,
+        "lon": -122.165554,
+        "siteType": "GRADIENT",
+        "n_months_total": 109,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "OKSR",
+        "siteName": "Oksrukuyik Creek NEON",
+        "domainCode": "D18",
+        "stateCode": "AK",
+        "lat": 68.669753,
+        "lon": -149.143018,
+        "siteType": "CORE",
+        "n_months_total": 47,
+        "n_warm_2021_2026": 28,
+        "latest_month": "2026-09"
+      },
+      {
+        "siteCode": "POSE",
+        "siteName": "Posey Creek NEON",
+        "domainCode": "D02",
+        "stateCode": "VA",
+        "lat": 38.89431,
+        "lon": -78.147258,
+        "siteType": "CORE",
+        "n_months_total": 128,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "PRIN",
+        "siteName": "Pringle Creek NEON",
+        "domainCode": "D11",
+        "stateCode": "TX",
+        "lat": 33.378517,
+        "lon": -97.782312,
+        "siteType": "CORE",
+        "n_months_total": 111,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "PRPO",
+        "siteName": "Prairie Pothole NEON",
+        "domainCode": "D09",
+        "stateCode": "ND",
+        "lat": 47.129839,
+        "lon": -99.253147,
+        "siteType": "CORE",
+        "n_months_total": 59,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "REDB",
+        "siteName": "Red Butte Creek NEON",
+        "domainCode": "D15",
+        "stateCode": "UT",
+        "lat": 40.783934,
+        "lon": -111.797887,
+        "siteType": "CORE",
+        "n_months_total": 102,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "SYCA",
+        "siteName": "Sycamore Creek NEON",
+        "domainCode": "D14",
+        "stateCode": "AZ",
+        "lat": 33.750993,
+        "lon": -111.508091,
+        "siteType": "CORE",
+        "n_months_total": 109,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "TECR",
+        "siteName": "Teakettle Creek - Watershed 2 NEON",
+        "domainCode": "D17",
+        "stateCode": "CA",
+        "lat": 36.955931,
+        "lon": -119.027363,
+        "siteType": "CORE",
+        "n_months_total": 93,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "TOMB",
+        "siteName": "Lower Tombigbee River NEON",
+        "domainCode": "D08",
+        "stateCode": "AL",
+        "lat": 31.853431,
+        "lon": -88.158872,
+        "siteType": "GRADIENT",
+        "n_months_total": 84,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "WALK",
+        "siteName": "Walker Branch NEON",
+        "domainCode": "D07",
+        "stateCode": "TN",
+        "lat": 35.957378,
+        "lon": -84.279251,
+        "siteType": "CORE",
+        "n_months_total": 125,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      },
+      {
+        "siteCode": "WLOU",
+        "siteName": "West St. Louis Creek NEON",
+        "domainCode": "D13",
+        "stateCode": "CO",
+        "lat": 39.891366,
+        "lon": -105.915395,
+        "siteType": "GRADIENT",
+        "n_months_total": 111,
+        "n_warm_2021_2026": 36,
+        "latest_month": "2026-10"
+      }
+    ],
+    "sample_stream_files": []
+  },
+  "nature_water_policy": {
+    "about_content": {
+      "status": 200,
+      "url": "https://www.nature.com/natwater/content",
+      "snippets": [
+        "[Analysis] erts RSS feed nature nature water content types Content Types Nature Water will publish the following articles: Article Analysis&nbsp; Correspondence* Review* Perspective* Comment* Matters Arising \u2013 see specialist submission process here (link). News &amp; Views* Policy Brief* Feature* Q&amp;A* World view For more information on these content types, please contact N",
+        "[Analysis] _______________________________________________________________________________________________________________________ Analysis An Analysis is a new analysis of existing data,&nbsp;describes new data obtained in a comparative analysis or introduces a new simulation or model that leads to novel and arresting conclusions of importance to a broad audience.&nbsp;System",
+        "[Analysis] ___________________________________________________________________________________________________________ Analysis An Analysis is a new analysis of existing data,&nbsp;describes new data obtained in a comparative analysis or introduces a new simulation or model that leads to novel and arresting conclusions of importance to a broad audience.&nbsp;Systematic reviews",
+        "[Analysis] _________________________________________________________________________________________ Analysis An Analysis is a new analysis of existing data,&nbsp;describes new data obtained in a comparative analysis or introduces a new simulation or model that leads to novel and arresting conclusions of importance to a broad audience.&nbsp;Systematic reviews or meta-analyses ",
+        "[Analysis] ____________ Analysis An Analysis is a new analysis of existing data,&nbsp;describes new data obtained in a comparative analysis or introduces a new simulation or model that leads to novel and arresting conclusions of importance to a broad audience.&nbsp;Systematic reviews or meta-analyses of primary research literature&nbsp;can also be accommodated by this format. ",
+        "[Analysis] comment on issues relevant to the journal\u2019s community. This format may not be used for presentation of research data or analysis.&nbsp; Format Correspondence \u2013&nbsp;between 300-800 words. Display items \u2013&nbsp;1 item. References \u2013&nbsp;up to 10 references. Article titles are omitted from the reference list.&nbsp; Correspondence may be peer-reviewed at the editors\u2019 di",
+        "[Analysis] stice, reduce misery, or fulfil some other societal goal. &nbsp; &nbsp; Explore content Research articles Reviews &amp; Analysis News &amp; Comment Videos Current issue Collections Sign up for alerts RSS feed About the journal Aims &amp; Scope Journal Information Editors Journal Metrics Our publishing models Research Cross-Journal Editorial Team Reviews Cross-Journa",
+        "[Abstract] arch. Articles are peer-reviewed and include received/accepted dates. Format Length \u2013&nbsp;up to 3,000 words, excluding abstract, Methods, references and figure legends. Abstract \u2013&nbsp;up to 150 words, unreferenced.&nbsp; Display items \u2013&nbsp;up to 7 items (figures and/or tables).&nbsp; Article should be divided as follows:&nbsp; Introduction (without heading)&nbsp",
+        "[Abstract] ved/accepted dates. Format Length \u2013&nbsp;up to 3,000 words, excluding abstract, Methods, references and figure legends. Abstract \u2013&nbsp;up to 150 words, unreferenced.&nbsp; Display items \u2013&nbsp;up to 7 items (figures and/or tables).&nbsp; Article should be divided as follows:&nbsp; Introduction (without heading)&nbsp; Main text Discussion/Conclusions Methods.&nbsp;\u200b",
+        "[Abstract] ary research literature&nbsp;can also be accommodated by this format. Format Length \u2013&nbsp;up to 4,000 words (excluding abstract, online Methods, references and figure legends) Abstract \u2013&nbsp;100-150 words, unreferenced.&nbsp; Display items \u2013&nbsp;up to 8 items (figures and/or tables).&nbsp; Analyses should be divided as follows:&nbsp; Introduction (without heading",
+        "[Abstract] this format. Format Length \u2013&nbsp;up to 4,000 words (excluding abstract, online Methods, references and figure legends) Abstract \u2013&nbsp;100-150 words, unreferenced.&nbsp; Display items \u2013&nbsp;up to 8 items (figures and/or tables).&nbsp; Analyses should be divided as follows:&nbsp; Introduction (without heading)&nbsp; Main text Discussion/Conclusions Methods.&nbsp;\u200b ",
+        "[Abstract] sable to send a pre-submission enquiry including a synopsis before preparing a manuscript for formal submission. Format Abstract \u2013&nbsp;up to 150 words, unreferenced. Main text \u2013&nbsp;up to 6,000 words (excluding abstract, references, figure/table captions and boxes). Display items \u2013&nbsp;up to 8 (either figures, tables or boxes). References \u2013&nbsp;up to 120. ______"
+      ]
+    },
+    "open_access": {
+      "status": 404,
+      "url": "https://www.nature.com/natwater/open-access",
+      "snippets": [
+        "[Analysis] navailable. The link you requested might be broken, or no longer exist. Explore content Research articles Reviews &amp; Analysis News &amp; Comment Videos Current issue Collections Sign up for alerts RSS feed About the journal Aims &amp; Scope Journal Information Editors Journal Metrics Our publishing models Research Cross-Journal Editorial Team Reviews Cross-Journa",
+        "[open access]  Editorial policies Content Types Contact Publish with us Submission Guidelines For Reviewers Language editing services Open access funding Submit manuscript window.dataLayer = window.dataLayer || []; window.dataLayer.push({ page: { content: { fundingWidget: \"true\", } } }); Search Search articles by subject, keyword or author Show results from All journals This journal",
+        "[open access] t Journals A-Z Articles by subject protocols.io Nature Index Nature Books Publishing policies Nature portfolio policies Open access Author &amp; Researcher services Reprints &amp; permissions Research data Language editing Scientific editing Nature Masterclasses Research Solutions Libraries &amp; institutions Librarian service &amp; tools Librarian portal Open research",
+        "[free]  Your US state privacy rights &copy; 2026 Springer Nature Limited var backHalf = false; var doi = false; var distractionFreeSelector = null; var mainParentSelector = document.querySelector('.js-main-column'); var prependAccessMessageTo = 'div.distractionFree'; var accessMessage = null; var idp = { institutionalLogin: function (names) { if (names.length && doi) {",
+        "[free]  null; var mainParentSelector = document.querySelector('.js-main-column'); var prependAccessMessageTo = 'div.distractionFree'; var accessMessage = null; var idp = { institutionalLogin: function (names) { if (names.length && doi) { if (mainParentSelector) { accessMessage = document.createElement('div'); if (backHalf) { accessMessage.innerHTML = ' Access provided ",
+        "[free] ent.createElement('div'); if (backHalf) { accessMessage.innerHTML = ' Access provided by ' + names[0] + ' '; distractionFreeSelector = document.querySelector(prependAccessMessageTo); if (distractionFreeSelector) { distractionFreeSelector.classList.remove('visually-hidden'); distractionFreeSelector.prepend(accessMessage); } } else { accessMessage.innerHTML = ' Ac",
+        "[free] rovided by ' + names[0] + ' '; distractionFreeSelector = document.querySelector(prependAccessMessageTo); if (distractionFreeSelector) { distractionFreeSelector.classList.remove('visually-hidden'); distractionFreeSelector.prepend(accessMessage); } } else { accessMessage.innerHTML = ' Access provided by ' + names[0] + ' '; mainParentSelector.prepend(accessMessage)",
+        "[free]  '; distractionFreeSelector = document.querySelector(prependAccessMessageTo); if (distractionFreeSelector) { distractionFreeSelector.classList.remove('visually-hidden'); distractionFreeSelector.prepend(accessMessage); } } else { accessMessage.innerHTML = ' Access provided by ' + names[0] + ' '; mainParentSelector.prepend(accessMessage); } } } } } ",
+        "[free] ccessMessageTo); if (distractionFreeSelector) { distractionFreeSelector.classList.remove('visually-hidden'); distractionFreeSelector.prepend(accessMessage); } } else { accessMessage.innerHTML = ' Access provided by ' + names[0] + ' '; mainParentSelector.prepend(accessMessage); } } } } } "
+      ]
+    },
+    "for_authors": {
+      "status": 404,
+      "url": "https://www.nature.com/natwater/for-authors",
+      "snippets": [
+        "[Analysis] navailable. The link you requested might be broken, or no longer exist. Explore content Research articles Reviews &amp; Analysis News &amp; Comment Videos Current issue Collections Sign up for alerts RSS feed About the journal Aims &amp; Scope Journal Information Editors Journal Metrics Our publishing models Research Cross-Journal Editorial Team Reviews Cross-Journa",
+        "[open access]  Editorial policies Content Types Contact Publish with us Submission Guidelines For Reviewers Language editing services Open access funding Submit manuscript window.dataLayer = window.dataLayer || []; window.dataLayer.push({ page: { content: { fundingWidget: \"true\", } } }); Search Search articles by subject, keyword or author Show results from All journals This journal",
+        "[open access] t Journals A-Z Articles by subject protocols.io Nature Index Nature Books Publishing policies Nature portfolio policies Open access Author &amp; Researcher services Reprints &amp; permissions Research data Language editing Scientific editing Nature Masterclasses Research Solutions Libraries &amp; institutions Librarian service &amp; tools Librarian portal Open research",
+        "[free]  Your US state privacy rights &copy; 2026 Springer Nature Limited var backHalf = false; var doi = false; var distractionFreeSelector = null; var mainParentSelector = document.querySelector('.js-main-column'); var prependAccessMessageTo = 'div.distractionFree'; var accessMessage = null; var idp = { institutionalLogin: function (names) { if (names.length && doi) {",
+        "[free]  null; var mainParentSelector = document.querySelector('.js-main-column'); var prependAccessMessageTo = 'div.distractionFree'; var accessMessage = null; var idp = { institutionalLogin: function (names) { if (names.length && doi) { if (mainParentSelector) { accessMessage = document.createElement('div'); if (backHalf) { accessMessage.innerHTML = ' Access provided ",
+        "[free] ent.createElement('div'); if (backHalf) { accessMessage.innerHTML = ' Access provided by ' + names[0] + ' '; distractionFreeSelector = document.querySelector(prependAccessMessageTo); if (distractionFreeSelector) { distractionFreeSelector.classList.remove('visually-hidden'); distractionFreeSelector.prepend(accessMessage); } } else { accessMessage.innerHTML = ' Ac",
+        "[free] rovided by ' + names[0] + ' '; distractionFreeSelector = document.querySelector(prependAccessMessageTo); if (distractionFreeSelector) { distractionFreeSelector.classList.remove('visually-hidden'); distractionFreeSelector.prepend(accessMessage); } } else { accessMessage.innerHTML = ' Access provided by ' + names[0] + ' '; mainParentSelector.prepend(accessMessage)",
+        "[free]  '; distractionFreeSelector = document.querySelector(prependAccessMessageTo); if (distractionFreeSelector) { distractionFreeSelector.classList.remove('visually-hidden'); distractionFreeSelector.prepend(accessMessage); } } else { accessMessage.innerHTML = ' Access provided by ' + names[0] + ' '; mainParentSelector.prepend(accessMessage); } } } } } ",
+        "[free] ccessMessageTo); if (distractionFreeSelector) { distractionFreeSelector.classList.remove('visually-hidden'); distractionFreeSelector.prepend(accessMessage); } } else { accessMessage.innerHTML = ' Access provided by ' + names[0] + ' '; mainParentSelector.prepend(accessMessage); } } } } } "
+      ]
+    }
+  }
+}

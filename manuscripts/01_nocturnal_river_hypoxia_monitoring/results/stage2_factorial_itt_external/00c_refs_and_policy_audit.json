@@ -1,0 +1,25 @@
+{
+  "checked_utc": "2026-11-28T12:02:51.882176+00:00",
+  "urls": {
+    "natwater_content": {
+      "status": 200,
+      "final_url": "https://www.nature.com/natwater/content",
+      "fee_mentions": []
+    },
+    "nature_portfolio_oa": {
+      "status": 200,
+      "final_url": "https://www.nature.com/nature-portfolio/for-authors/openaccess",
+      "fee_mentions": []
+    },
+    "sn_hybrid_apc": {
+      "status": 404,
+      "final_url": "https://www.springernature.com/gp/open-science/journals-and-books/hybrid-journals",
+      "fee_mentions": []
+    },
+    "nature_oa_fees": {
+      "status": 404,
+      "final_url": "https://www.nature.com/nature-portfolio/open-access/publish-open-access",
+      "fee_mentions": []
+    }
+  }
+}

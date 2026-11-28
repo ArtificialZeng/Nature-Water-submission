@@ -1,0 +1,1185 @@
+{
+  "version": "v6",
+  "unseen_post_design_seasons": {
+    "usgs_2025_approved_unseen": {
+      "data_qualifier_audit": {
+        "pct_approved": 95.53,
+        "pct_provisional": 4.47,
+        "total_points": 2017709
+      },
+      "loro": {
+        "n_sites": 122,
+        "n_clusters": 17,
+        "n_common_nights": 20032,
+        "n_loro_pos_nights": 2028,
+        "recall_1430_pct": [
+          36.83,
+          22.83,
+          50.84
+        ],
+        "recall_1030_pct": [
+          51.63,
+          37.31,
+          65.94
+        ],
+        "recall_first_light_sr_p30_pct": [
+          85.6,
+          81.31,
+          89.9
+        ],
+        "recall_predawn_sr_m30_pct": [
+          84.91,
+          81.61,
+          88.21
+        ],
+        "ref_neg_alarm_predawn_pct": 0.033,
+        "ref_neg_alarm_first_light_pct": 0.211,
+        "paired_gain_predawn_vs_1430_pp": [
+          48.08,
+          34.24,
+          61.92
+        ],
+        "paired_gain_first_light_vs_1430_pp": [
+          48.77,
+          34.71,
+          62.82
+        ]
+      },
+      "april1_itt_factorial": {
+        "label": "USGS 2025 Unseen Approved Season (Frozen <=2024)",
+        "eval_years": [
+          2025
+        ],
+        "n_enrolled_apr1_itt": 133,
+        "n_ge60_days": 120,
+        "n_partial_1_59_days": 1,
+        "n_zero_day_dark": 12,
+        "n_clusters_for_ci": 17,
+        "n_impaired_sy": 61,
+        "total_true_episodes": 1958,
+        "protocols": {
+          "grab_agency_clock": {
+            "true_ep_per_100_dayeq": 2.56,
+            "impaired_reach_cov_pct": 43.5,
+            "episode_miss_rate_pct": 95.8
+          },
+          "grab_first_light": {
+            "true_ep_per_100_dayeq": 3.21,
+            "impaired_reach_cov_pct": 54.2,
+            "episode_miss_rate_pct": 94.8
+          },
+          "grab_predawn_1p75": {
+            "true_ep_per_100_dayeq": 2.06,
+            "impaired_reach_cov_pct": 45.2,
+            "episode_miss_rate_pct": 96.6
+          },
+          "hyb20_random__agency": {
+            "true_ep_per_100_dayeq": 14.4,
+            "impaired_reach_cov_pct": 52.4,
+            "episode_miss_rate_pct": 76.5
+          },
+          "hyb20_random__first_light": {
+            "true_ep_per_100_dayeq": 14.83,
+            "impaired_reach_cov_pct": 60.3,
+            "episode_miss_rate_pct": 75.8
+          },
+          "hyb20_simple_history__agency": {
+            "true_ep_per_100_dayeq": 44.77,
+            "impaired_reach_cov_pct": 51.2,
+            "episode_miss_rate_pct": 27.0
+          },
+          "hyb20_simple_history__first_light": {
+            "true_ep_per_100_dayeq": 45.09,
+            "impaired_reach_cov_pct": 58.8,
+            "episode_miss_rate_pct": 26.5
+          },
+          "hyb20_composite__agency": {
+            "true_ep_per_100_dayeq": 44.74,
+            "impaired_reach_cov_pct": 51.0,
+            "episode_miss_rate_pct": 27.1
+          },
+          "hyb20_composite__first_light": {
+            "true_ep_per_100_dayeq": 45.07,
+            "impaired_reach_cov_pct": 58.9,
+            "episode_miss_rate_pct": 26.5
+          },
+          "hyb20_oracle__agency": {
+            "true_ep_per_100_dayeq": 55.0,
+            "impaired_reach_cov_pct": 52.1,
+            "episode_miss_rate_pct": 10.3
+          }
+        },
+        "contrasts": {
+          "simple_history_vs_random_clock_fixed": {
+            "rate_a": 44.76887218045113,
+            "rate_ref": 14.395435463659146,
+            "diff": 30.373436716791986,
+            "se": 8.074620466099189,
+            "ci95": [
+              13.256006001507917,
+              47.49086743207606
+            ],
+            "p_val": 0.0017055097805160901,
+            "n_clusters": 17
+          },
+          "composite_vs_random_clock_fixed": {
+            "rate_a": 44.73592418546367,
+            "rate_ref": 14.395435463659146,
+            "diff": 30.340488721804526,
+            "se": 7.956794179229523,
+            "ci95": [
+              13.472838576443028,
+              47.20813886716603
+            ],
+            "p_val": 0.001529685867434738,
+            "n_clusters": 17
+          },
+          "composite_vs_simple_history_clock_fixed": {
+            "rate_a": 44.73592418546367,
+            "rate_ref": 44.76887218045113,
+            "diff": -0.032947994987459595,
+            "se": 0.41410379581966195,
+            "ci95": [
+              -0.9108088261731974,
+              0.8449128361982782
+            ],
+            "p_val": 0.9375702197487352,
+            "n_clusters": 17
+          },
+          "first_light_vs_agency_within_grab": {
+            "rate_a": 3.206766917293233,
+            "rate_ref": 2.55889724310777,
+            "diff": 0.647869674185463,
+            "se": 0.29591051151748715,
+            "ci95": [
+              0.020567412724269984,
+              1.275171935646656
+            ],
+            "p_val": 0.0437346601211035,
+            "n_clusters": 17
+          },
+          "first_light_vs_agency_within_simple_hyb_ep": {
+            "rate_a": 45.08836936090225,
+            "rate_ref": 44.76887218045113,
+            "diff": 0.3194971804511155,
+            "se": 0.15210357947776867,
+            "ci95": [
+              -0.002948003714327574,
+              0.6419423646165586
+            ],
+            "p_val": 0.05188863987833492,
+            "n_clusters": 17
+          },
+          "first_light_vs_agency_within_simple_hyb_cov": {
+            "rate_a": 58.79196721311476,
+            "rate_ref": 51.15295081967213,
+            "diff": 7.639016393442631,
+            "se": 2.4556401358991398,
+            "ci95": [
+              2.4332918563696433,
+              12.84474093051562
+            ],
+            "p_val": 0.0067258941142878115,
+            "n_clusters": 17
+          }
+        }
+      }
+    },
+    "usgs_2026_provisional_unseen": {
+      "data_qualifier_audit": {
+        "pct_approved": 37.81,
+        "pct_provisional": 62.19,
+        "total_points": 1947201
+      },
+      "loro": {
+        "n_sites": 114,
+        "n_clusters": 17,
+        "n_common_nights": 19298,
+        "n_loro_pos_nights": 2267,
+        "recall_1430_pct": [
+          34.36,
+          18.57,
+          50.16
+        ],
+        "recall_1030_pct": [
+          42.92,
+          24.67,
+          61.17
+        ],
+        "recall_first_light_sr_p30_pct": [
+          82.09,
+          76.07,
+          88.12
+        ],
+        "recall_predawn_sr_m30_pct": [
+          82.49,
+          77.63,
+          87.35
+        ],
+        "ref_neg_alarm_predawn_pct": 0.041,
+        "ref_neg_alarm_first_light_pct": 0.2,
+        "paired_gain_predawn_vs_1430_pp": [
+          48.13,
+          32.05,
+          64.2
+        ],
+        "paired_gain_first_light_vs_1430_pp": [
+          47.73,
+          32.74,
+          62.71
+        ]
+      },
+      "april1_itt_factorial": {
+        "label": "USGS 2026 Unseen Provisional Season (Frozen <=2025)",
+        "eval_years": [
+          2026
+        ],
+        "n_enrolled_apr1_itt": 122,
+        "n_ge60_days": 114,
+        "n_partial_1_59_days": 0,
+        "n_zero_day_dark": 8,
+        "n_clusters_for_ci": 17,
+        "n_impaired_sy": 63,
+        "total_true_episodes": 2101,
+        "protocols": {
+          "grab_agency_clock": {
+            "true_ep_per_100_dayeq": 2.63,
+            "impaired_reach_cov_pct": 42.5,
+            "episode_miss_rate_pct": 96.3
+          },
+          "grab_first_light": {
+            "true_ep_per_100_dayeq": 3.7,
+            "impaired_reach_cov_pct": 55.8,
+            "episode_miss_rate_pct": 94.8
+          },
+          "grab_predawn_1p75": {
+            "true_ep_per_100_dayeq": 2.45,
+            "impaired_reach_cov_pct": 49.1,
+            "episode_miss_rate_pct": 96.6
+          },
+          "hyb20_random__agency": {
+            "true_ep_per_100_dayeq": 17.41,
+            "impaired_reach_cov_pct": 52.4,
+            "episode_miss_rate_pct": 75.7
+          },
+          "hyb20_random__first_light": {
+            "true_ep_per_100_dayeq": 18.06,
+            "impaired_reach_cov_pct": 61.9,
+            "episode_miss_rate_pct": 74.8
+          },
+          "hyb20_simple_history__agency": {
+            "true_ep_per_100_dayeq": 41.41,
+            "impaired_reach_cov_pct": 49.3,
+            "episode_miss_rate_pct": 42.3
+          },
+          "hyb20_simple_history__first_light": {
+            "true_ep_per_100_dayeq": 42.0,
+            "impaired_reach_cov_pct": 59.1,
+            "episode_miss_rate_pct": 41.5
+          },
+          "hyb20_composite__agency": {
+            "true_ep_per_100_dayeq": 40.0,
+            "impaired_reach_cov_pct": 50.0,
+            "episode_miss_rate_pct": 44.3
+          },
+          "hyb20_composite__first_light": {
+            "true_ep_per_100_dayeq": 40.64,
+            "impaired_reach_cov_pct": 59.5,
+            "episode_miss_rate_pct": 43.4
+          },
+          "hyb20_oracle__agency": {
+            "true_ep_per_100_dayeq": 60.14,
+            "impaired_reach_cov_pct": 49.2,
+            "episode_miss_rate_pct": 16.2
+          }
+        },
+        "contrasts": {
+          "simple_history_vs_random_clock_fixed": {
+            "rate_a": 41.41427424863389,
+            "rate_ref": 17.413073770491806,
+            "diff": 24.00120047814208,
+            "se": 8.272582328848689,
+            "ci95": [
+              6.464109360971641,
+              41.53829159531252
+            ],
+            "p_val": 0.010412982162826268,
+            "n_clusters": 17
+          },
+          "composite_vs_random_clock_fixed": {
+            "rate_a": 40.00209357923498,
+            "rate_ref": 17.413073770491806,
+            "diff": 22.589019808743174,
+            "se": 8.605553855688587,
+            "ci95": [
+              4.346060587335039,
+              40.83197903015131
+            ],
+            "p_val": 0.018384632105395315,
+            "n_clusters": 17
+          },
+          "composite_vs_simple_history_clock_fixed": {
+            "rate_a": 40.00209357923498,
+            "rate_ref": 41.41427424863389,
+            "diff": -1.4121806693989072,
+            "se": 1.4062317192948668,
+            "ci95": [
+              -4.393258743065111,
+              1.5688974042672967
+            ],
+            "p_val": 0.33021424852220305,
+            "n_clusters": 17
+          },
+          "first_light_vs_agency_within_grab": {
+            "rate_a": 3.6976605191256837,
+            "rate_ref": 2.633452868852459,
+            "diff": 1.0642076502732247,
+            "se": 0.3703446708666765,
+            "ci95": [
+              0.2791120199646059,
+              1.8493032805818435
+            ],
+            "p_val": 0.011029507864456445,
+            "n_clusters": 17
+          },
+          "first_light_vs_agency_within_simple_hyb_ep": {
+            "rate_a": 41.996910860655746,
+            "rate_ref": 41.41427424863389,
+            "diff": 0.582636612021858,
+            "se": 0.21271121251119238,
+            "ci95": [
+              0.13170898541560289,
+              1.0335642386281132
+            ],
+            "p_val": 0.014556584971769704,
+            "n_clusters": 17
+          },
+          "first_light_vs_agency_within_simple_hyb_cov": {
+            "rate_a": 59.0663492063492,
+            "rate_ref": 49.33087301587301,
+            "diff": 9.735476190476192,
+            "se": 2.589661303696078,
+            "ci95": [
+              4.2456394695826525,
+              15.22531291136973
+            ],
+            "p_val": 0.0017135578893225922,
+            "n_clusters": 17
+          }
+        }
+      }
+    },
+    "uk_ea_2026_unseen": {
+      "loro": {
+        "n_sites": 24,
+        "n_clusters": 14,
+        "n_common_nights": 4029,
+        "n_loro_pos_nights": 328,
+        "recall_1430_pct": [
+          39.63,
+          8.99,
+          70.28
+        ],
+        "recall_1030_pct": [
+          58.84,
+          28.38,
+          89.31
+        ],
+        "recall_first_light_sr_p30_pct": [
+          90.85,
+          85.4,
+          96.31
+        ],
+        "recall_predawn_sr_m30_pct": [
+          91.46,
+          86.4,
+          96.52
+        ],
+        "ref_neg_alarm_predawn_pct": 0.297,
+        "ref_neg_alarm_first_light_pct": 0.757,
+        "paired_gain_predawn_vs_1430_pp": [
+          51.83,
+          20.76,
+          82.9
+        ],
+        "paired_gain_first_light_vs_1430_pp": [
+          51.22,
+          20.59,
+          81.84
+        ]
+      },
+      "april1_itt_factorial": {
+        "label": "England EA 2026 Unseen Season (Frozen <=2025)",
+        "eval_years": [
+          2026
+        ],
+        "n_enrolled_apr1_itt": 25,
+        "n_ge60_days": 24,
+        "n_partial_1_59_days": 0,
+        "n_zero_day_dark": 1,
+        "n_clusters_for_ci": 15,
+        "n_impaired_sy": 11,
+        "total_true_episodes": 389,
+        "protocols": {
+          "grab_agency_clock": {
+            "true_ep_per_100_dayeq": 2.65,
+            "impaired_reach_cov_pct": 56.1,
+            "episode_miss_rate_pct": 95.9
+          },
+          "grab_first_light": {
+            "true_ep_per_100_dayeq": 3.36,
+            "impaired_reach_cov_pct": 63.5,
+            "episode_miss_rate_pct": 94.8
+          },
+          "grab_predawn_1p75": {
+            "true_ep_per_100_dayeq": 2.05,
+            "impaired_reach_cov_pct": 57.0,
+            "episode_miss_rate_pct": 96.8
+          },
+          "hyb20_random__agency": {
+            "true_ep_per_100_dayeq": 14.07,
+            "impaired_reach_cov_pct": 62.3,
+            "episode_miss_rate_pct": 78.3
+          },
+          "hyb20_random__first_light": {
+            "true_ep_per_100_dayeq": 14.5,
+            "impaired_reach_cov_pct": 68.1,
+            "episode_miss_rate_pct": 77.6
+          },
+          "hyb20_simple_history__agency": {
+            "true_ep_per_100_dayeq": 42.32,
+            "impaired_reach_cov_pct": 61.8,
+            "episode_miss_rate_pct": 34.7
+          },
+          "hyb20_simple_history__first_light": {
+            "true_ep_per_100_dayeq": 42.72,
+            "impaired_reach_cov_pct": 66.1,
+            "episode_miss_rate_pct": 34.1
+          },
+          "hyb20_composite__agency": {
+            "true_ep_per_100_dayeq": 45.8,
+            "impaired_reach_cov_pct": 62.1,
+            "episode_miss_rate_pct": 29.4
+          },
+          "hyb20_composite__first_light": {
+            "true_ep_per_100_dayeq": 46.08,
+            "impaired_reach_cov_pct": 65.4,
+            "episode_miss_rate_pct": 28.9
+          },
+          "hyb20_oracle__agency": {
+            "true_ep_per_100_dayeq": 56.71,
+            "impaired_reach_cov_pct": 63.8,
+            "episode_miss_rate_pct": 12.5
+          }
+        },
+        "contrasts": {
+          "simple_history_vs_random_clock_fixed": {
+            "rate_a": 42.323391666666666,
+            "rate_ref": 14.070575000000005,
+            "diff": 28.25281666666666,
+            "se": 15.01247004565045,
+            "ci95": [
+              -3.945729240009207,
+              60.45136257334253
+            ],
+            "p_val": 0.08079642255477326,
+            "n_clusters": 15
+          },
+          "composite_vs_random_clock_fixed": {
+            "rate_a": 45.79782500000001,
+            "rate_ref": 14.070575000000005,
+            "diff": 31.727250000000005,
+            "se": 15.457030916139821,
+            "ci95": [
+              -1.424784143670621,
+              64.87928414367063
+            ],
+            "p_val": 0.059294430050252256,
+            "n_clusters": 15
+          },
+          "composite_vs_simple_history_clock_fixed": {
+            "rate_a": 45.79782500000001,
+            "rate_ref": 42.323391666666666,
+            "diff": 3.4744333333333444,
+            "se": 3.702410952533945,
+            "ci95": [
+              -4.466448390862537,
+              11.415315057529225
+            ],
+            "p_val": 0.36393512519281335,
+            "n_clusters": 15
+          },
+          "first_light_vs_agency_within_grab": {
+            "rate_a": 3.3616666666666672,
+            "rate_ref": 2.64625,
+            "diff": 0.715416666666667,
+            "se": 0.6872748172345338,
+            "ci95": [
+              -0.7586412122791026,
+              2.1894745456124367
+            ],
+            "p_val": 0.31554388659634935,
+            "n_clusters": 15
+          },
+          "first_light_vs_agency_within_simple_hyb_ep": {
+            "rate_a": 42.715199999999996,
+            "rate_ref": 42.323391666666666,
+            "diff": 0.39180833333333,
+            "se": 0.26023517096185783,
+            "ci95": [
+              -0.16634059707367654,
+              0.9499572637403365
+            ],
+            "p_val": 0.15439728455574975,
+            "n_clusters": 15
+          },
+          "first_light_vs_agency_within_simple_hyb_cov": {
+            "rate_a": 66.1190909090909,
+            "rate_ref": 61.75090909090909,
+            "diff": 4.36818181818181,
+            "se": 2.363416405993881,
+            "ci95": [
+              -0.7008422274004058,
+              9.437205863764026
+            ],
+            "p_val": 0.08579815923225587,
+            "n_clusters": 15
+          }
+        }
+      }
+    }
+  },
+  "dual_sensor_predawn_verification": {
+    "usgs_dual": {
+      "label": "USGS Dual Co-Located Continuous DO Freshwater Rivers (2023-2025)",
+      "n_total_candidate_pairs": 6,
+      "n_well_mixed_pairs": 2,
+      "station_audit": [
+        {
+          "id": "01389005",
+          "name": "Passaic River below Pompton Riv at Two Bridges NJ",
+          "desc": ",from right intake vs ,from middle intake",
+          "n_overlap": 12958,
+          "n_predawn_2h": 1082,
+          "pearson_r": 0.7755,
+          "bias_s1_minus_s2": -0.706,
+          "mae_mgL": 0.781,
+          "well_mixed_co_located": true
+        },
+        {
+          "id": "02304517",
+          "name": "HILLSBOROUGH R BL HANNAHS WHIRL NR SULPHUR SPGS FL",
+          "desc": "TOP vs BOTTOM",
+          "n_overlap": 52293,
+          "n_predawn_2h": 4358,
+          "pearson_r": 0.6582,
+          "bias_s1_minus_s2": 0.953,
+          "mae_mgL": 1.054,
+          "well_mixed_co_located": false
+        },
+        {
+          "id": "01576003",
+          "name": "Susquehanna River at Columbia, PA",
+          "desc": "East vs West",
+          "n_overlap": 50967,
+          "n_predawn_2h": 4251,
+          "pearson_r": 0.8455,
+          "bias_s1_minus_s2": -0.047,
+          "mae_mgL": 0.499,
+          "well_mixed_co_located": true
+        },
+        {
+          "id": "0208114150",
+          "name": "ROANOKE RIVER AT NC 45 NR WESTOVER, NC",
+          "desc": "TOP vs BOTTOM",
+          "n_overlap": 51395,
+          "n_predawn_2h": 4279,
+          "pearson_r": 0.6427,
+          "bias_s1_minus_s2": 0.645,
+          "mae_mgL": 0.666,
+          "well_mixed_co_located": false
+        },
+        {
+          "id": "302309081333001",
+          "name": "ST JOHNS R DAMES POINT BRIDGE AT JACKSONVILLE, FL",
+          "desc": "TOP, [Top] vs BOTTOM, [Bottom]",
+          "n_overlap": 3164,
+          "n_predawn_2h": 261,
+          "pearson_r": 0.9767,
+          "bias_s1_minus_s2": 0.095,
+          "mae_mgL": 0.106,
+          "well_mixed_co_located": false
+        },
+        {
+          "id": "11336600",
+          "name": "DELTA CROSS CHANNEL NR WALNUT GROVE",
+          "desc": "nan vs LOWER-4 FT FROM BED",
+          "n_overlap": 35251,
+          "n_predawn_2h": 2943,
+          "pearson_r": 0.5012,
+          "bias_s1_minus_s2": 0.44,
+          "mae_mgL": 0.46,
+          "well_mixed_co_located": false
+        }
+      ],
+      "agreement_all_warm_season": {
+        "n_pairs": 63832,
+        "n_stations": 2,
+        "pearson_r": 0.8741,
+        "mean_bias_mgL": -0.181,
+        "median_abs_err_mgL": 0.4,
+        "mae_mgL": 0.556,
+        "p90_abs_err_mgL": 1.1,
+        "pct_within_0p2_mgL": 32.4,
+        "pct_within_0p5_mgL": 61.1,
+        "binary_lt5_agreement_pct": 97.4,
+        "binary_lt5_kappa": 0.636
+      },
+      "agreement_daytime_10_16h": {
+        "n_pairs": 15972,
+        "n_stations": 2,
+        "pearson_r": 0.8632,
+        "mean_bias_mgL": -0.407,
+        "median_abs_err_mgL": 0.5,
+        "mae_mgL": 0.681,
+        "p90_abs_err_mgL": 1.3,
+        "pct_within_0p2_mgL": 23.8,
+        "pct_within_0p5_mgL": 50.5,
+        "binary_lt5_agreement_pct": 98.5,
+        "binary_lt5_kappa": 0.725
+      },
+      "agreement_predawn_2h_all": {
+        "n_pairs": 5333,
+        "n_stations": 2,
+        "pearson_r": 0.8926,
+        "mean_bias_mgL": -0.032,
+        "median_abs_err_mgL": 0.4,
+        "mae_mgL": 0.496,
+        "p90_abs_err_mgL": 0.9,
+        "pct_within_0p2_mgL": 31.4,
+        "pct_within_0p5_mgL": 65.1,
+        "binary_lt5_agreement_pct": 96.3,
+        "binary_lt5_kappa": 0.597
+      },
+      "agreement_4_to_6_mgL_all": {
+        "n_pairs": 5973,
+        "n_stations": 1,
+        "pearson_r": 0.3654,
+        "mean_bias_mgL": -0.822,
+        "median_abs_err_mgL": 0.4,
+        "mae_mgL": 0.898,
+        "p90_abs_err_mgL": 2.5,
+        "pct_within_0p2_mgL": 36.4,
+        "pct_within_0p5_mgL": 54.6,
+        "binary_lt5_agreement_pct": 76.1,
+        "binary_lt5_kappa": 0.475
+      },
+      "agreement_predawn_2h_4_to_6_mgL": {
+        "n_pairs": 581,
+        "n_stations": 1,
+        "pearson_r": 0.4453,
+        "mean_bias_mgL": -0.603,
+        "median_abs_err_mgL": 0.3,
+        "mae_mgL": 0.684,
+        "p90_abs_err_mgL": 1.9,
+        "pct_within_0p2_mgL": 39.6,
+        "pct_within_0p5_mgL": 60.2,
+        "binary_lt5_agreement_pct": 71.9,
+        "binary_lt5_kappa": 0.408
+      },
+      "cross_instrument_loro": {
+        "S1_schedule_vs_S2_truth": {
+          "n_nights": 1044,
+          "n_truth_lt5_nights": 96,
+          "recall_1430_pct": 62.5,
+          "recall_first_light_pct": 87.5,
+          "recall_predawn_pct": 86.46,
+          "gain_predawn_vs_1430_pp": [
+            23.96,
+            23.96,
+            23.96
+          ],
+          "gain_first_light_vs_1430_pp": [
+            25.0,
+            25.0,
+            25.0
+          ],
+          "cross_instrument_predawn_fa_pct": 8.861
+        },
+        "S2_schedule_vs_S1_truth": {
+          "n_nights": 1044,
+          "n_truth_lt5_nights": 177,
+          "recall_1430_pct": 30.51,
+          "recall_first_light_pct": 44.07,
+          "recall_predawn_pct": 45.76,
+          "gain_predawn_vs_1430_pp": [
+            15.25,
+            15.25,
+            15.25
+          ],
+          "gain_first_light_vs_1430_pp": [
+            13.56,
+            13.56,
+            13.56
+          ],
+          "cross_instrument_predawn_fa_pct": 0.807
+        }
+      }
+    },
+    "uk_ea_dual": {
+      "label": "UK EA Co-Located Independent Continuous DO River Sonde Pairs (<=0.5 km)",
+      "n_total_candidate_pairs": 16,
+      "n_well_mixed_pairs": 5,
+      "station_audit": [
+        {
+          "id": "E06152A_vs_E16019A",
+          "name": "INNY_CONSENTED DISCHARGE US_E_201905 vs INNY_CONSENTED DISCHARGE DS_E_201905",
+          "desc": "dist=0.095 km",
+          "n_overlap": 128185,
+          "n_predawn_2h": 10721,
+          "pearson_r": 0.6942,
+          "bias_s1_minus_s2": 0.336,
+          "mae_mgL": 0.457,
+          "well_mixed_co_located": false
+        },
+        {
+          "id": "E14107A_vs_E01318A",
+          "name": "LEIGHTON MOSS_SPRING_E_201902 vs LEIGHTON MOSS_OLDFIELDS DYKE_E_201902",
+          "desc": "dist=0.102 km",
+          "n_overlap": 7220,
+          "n_predawn_2h": 599,
+          "pearson_r": 0.4919,
+          "bias_s1_minus_s2": -1.232,
+          "mae_mgL": 2.183,
+          "well_mixed_co_located": false
+        },
+        {
+          "id": "E10008A_vs_E13121A",
+          "name": "LITTLESTOCK BROOK_THE HEATH US_PS_201712 vs LITTLESTOCK BROOK_HEATH FARM DS_201712",
+          "desc": "dist=0.483 km",
+          "n_overlap": 8684,
+          "n_predawn_2h": 724,
+          "pearson_r": 0.7407,
+          "bias_s1_minus_s2": 0.343,
+          "mae_mgL": 0.438,
+          "well_mixed_co_located": true
+        },
+        {
+          "id": "E04270A_vs_E16096A",
+          "name": "HELLEDIKE BECK_DRYHOLME US_E_201910 vs HELLEDIKE BECK_DRYHOLME DS_E_201910",
+          "desc": "dist=0.312 km",
+          "n_overlap": 6979,
+          "n_predawn_2h": 584,
+          "pearson_r": 0.6568,
+          "bias_s1_minus_s2": -2.465,
+          "mae_mgL": 2.734,
+          "well_mixed_co_located": false
+        },
+        {
+          "id": "E02767A_vs_E08388A",
+          "name": "RONS CLIFF DIKE_HEALD LANE_E_202505 vs OCHRE DIKE_HAGG WOOD_E_202505",
+          "desc": "dist=0.075 km",
+          "n_overlap": 8135,
+          "n_predawn_2h": 675,
+          "pearson_r": 0.8869,
+          "bias_s1_minus_s2": -0.01,
+          "mae_mgL": 0.285,
+          "well_mixed_co_located": true
+        },
+        {
+          "id": "E08380A_vs_E03590A",
+          "name": "BRENT_EALING GOLF COURSE_E_202412 vs BRENT_US EALING GOLF COURSE_E_202506",
+          "desc": "dist=0.304 km",
+          "n_overlap": 3560,
+          "n_predawn_2h": 300,
+          "pearson_r": 0.6707,
+          "bias_s1_minus_s2": -0.181,
+          "mae_mgL": 1.354,
+          "well_mixed_co_located": false
+        },
+        {
+          "id": "E01798B_vs_E01798A",
+          "name": "DELPH_WELNEY BRIDGE_DEPTH_E_202404 vs DELPH_WELNEY BRIDGE_SURFACE_E_202404",
+          "desc": "dist=0.0 km",
+          "n_overlap": 10629,
+          "n_predawn_2h": 873,
+          "pearson_r": 0.4056,
+          "bias_s1_minus_s2": -1.801,
+          "mae_mgL": 1.874,
+          "well_mixed_co_located": false
+        },
+        {
+          "id": "E06208A_vs_E04258A",
+          "name": "BOATHOUSE SLUICE DS MARTIN MERE vs BOATHOUSE SLUICE US MARTIN MERE",
+          "desc": "dist=0.366 km",
+          "n_overlap": 8824,
+          "n_predawn_2h": 735,
+          "pearson_r": 0.7439,
+          "bias_s1_minus_s2": 0.152,
+          "mae_mgL": 2.083,
+          "well_mixed_co_located": false
+        },
+        {
+          "id": "E03717A_vs_E03584A",
+          "name": "GOLBORNE BROOK_E_202509 vs CODDINGTON BROOK_E_202510",
+          "desc": "dist=0.145 km",
+          "n_overlap": 1130,
+          "n_predawn_2h": 92,
+          "pearson_r": 0.9064,
+          "bias_s1_minus_s2": 0.576,
+          "mae_mgL": 0.576,
+          "well_mixed_co_located": true
+        },
+        {
+          "id": "E02797A_vs_E03662A",
+          "name": "CHAPEL BROOK_US CHERRIES_E_202511 vs CHAPEL BROOK_DS CHERRIES_E_202511",
+          "desc": "dist=0.011 km",
+          "n_overlap": 877,
+          "n_predawn_2h": 75,
+          "pearson_r": 0.6733,
+          "bias_s1_minus_s2": 1.207,
+          "mae_mgL": 1.208,
+          "well_mixed_co_located": false
+        },
+        {
+          "id": "E03227A_vs_E12130A",
+          "name": "WELNEY COUNTERDRAIN 2019 vs WELNEY DELPH 2019",
+          "desc": "dist=0.207 km",
+          "n_overlap": 8793,
+          "n_predawn_2h": 733,
+          "pearson_r": 0.282,
+          "bias_s1_minus_s2": 4.132,
+          "mae_mgL": 5.25,
+          "well_mixed_co_located": false
+        },
+        {
+          "id": "E08431A_vs_E02658A",
+          "name": "GRACE DIEU_US MANHOLE_E_202502 vs GRACE DIEU_DS MANHOLE_E_202502",
+          "desc": "dist=0.0 km",
+          "n_overlap": 5539,
+          "n_predawn_2h": 462,
+          "pearson_r": 0.9663,
+          "bias_s1_minus_s2": -0.113,
+          "mae_mgL": 0.15,
+          "well_mixed_co_located": true
+        },
+        {
+          "id": "E04765A_vs_E01835A",
+          "name": "TAS_FORNCETT MEADOW 1_E_202602 vs TAS_FORNCETT MEADOW 2_E_202602",
+          "desc": "dist=0.283 km",
+          "n_overlap": 3498,
+          "n_predawn_2h": 286,
+          "pearson_r": 0.5956,
+          "bias_s1_minus_s2": -1.303,
+          "mae_mgL": 1.626,
+          "well_mixed_co_located": false
+        },
+        {
+          "id": "E05244A_vs_E04329A",
+          "name": "SILVERDALE BROOK_WALLEYS QUARRY LANDFILL_E_202106 vs SILVERDALE BROOK_WALLEYS QUARRY LANDFILL US_E_202106",
+          "desc": "dist=0.058 km",
+          "n_overlap": 5869,
+          "n_predawn_2h": 488,
+          "pearson_r": 0.7883,
+          "bias_s1_minus_s2": 0.048,
+          "mae_mgL": 0.304,
+          "well_mixed_co_located": false
+        },
+        {
+          "id": "E01355A_vs_E07248A",
+          "name": "ALNE_GREAT ALNE MILL DS_E_201911 vs ALNE_GREAT ALNE MILL US_E_201911",
+          "desc": "dist=0.159 km",
+          "n_overlap": 1598,
+          "n_predawn_2h": 118,
+          "pearson_r": 0.9552,
+          "bias_s1_minus_s2": -0.04,
+          "mae_mgL": 0.302,
+          "well_mixed_co_located": true
+        },
+        {
+          "id": "E04066A_vs_E15010A",
+          "name": "WELNEY DELPH 2017 vs WELNEY COUNTERDRAIN 2017",
+          "desc": "dist=0.072 km",
+          "n_overlap": 8815,
+          "n_predawn_2h": 735,
+          "pearson_r": 0.5317,
+          "bias_s1_minus_s2": -3.579,
+          "mae_mgL": 4.2,
+          "well_mixed_co_located": false
+        }
+      ],
+      "agreement_all_warm_season": {
+        "n_pairs": 25082,
+        "n_stations": 5,
+        "pearson_r": 0.7917,
+        "mean_bias_mgL": 0.114,
+        "median_abs_err_mgL": 0.24,
+        "mae_mgL": 0.323,
+        "p90_abs_err_mgL": 0.67,
+        "pct_within_0p2_mgL": 43.3,
+        "pct_within_0p5_mgL": 79.8,
+        "binary_lt5_agreement_pct": 99.9,
+        "binary_lt5_kappa": 0.0
+      },
+      "agreement_daytime_10_16h": {
+        "n_pairs": 6255,
+        "n_stations": 5,
+        "pearson_r": 0.7852,
+        "mean_bias_mgL": 0.063,
+        "median_abs_err_mgL": 0.22,
+        "mae_mgL": 0.3,
+        "p90_abs_err_mgL": 0.62,
+        "pct_within_0p2_mgL": 47.2,
+        "pct_within_0p5_mgL": 83.4,
+        "binary_lt5_agreement_pct": 99.8,
+        "binary_lt5_kappa": 0.0
+      },
+      "agreement_predawn_2h_all": {
+        "n_pairs": 2071,
+        "n_stations": 5,
+        "pearson_r": 0.7658,
+        "mean_bias_mgL": 0.114,
+        "median_abs_err_mgL": 0.26,
+        "mae_mgL": 0.332,
+        "p90_abs_err_mgL": 0.68,
+        "pct_within_0p2_mgL": 40.9,
+        "pct_within_0p5_mgL": 77.4,
+        "binary_lt5_agreement_pct": 99.9,
+        "binary_lt5_kappa": 0.0
+      },
+      "agreement_4_to_6_mgL_all": {
+        "n_pairs": 0
+      },
+      "agreement_predawn_2h_4_to_6_mgL": {
+        "n_pairs": 0
+      },
+      "cross_instrument_loro": {
+        "S1_schedule_vs_S2_truth": {
+          "n_nights": 741,
+          "n_truth_lt5_nights": 0,
+          "recall_1430_pct": 0.0,
+          "recall_first_light_pct": 0.0,
+          "recall_predawn_pct": 0.0,
+          "gain_predawn_vs_1430_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gain_first_light_vs_1430_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cross_instrument_predawn_fa_pct": 0.0
+        },
+        "S2_schedule_vs_S1_truth": {
+          "n_nights": 741,
+          "n_truth_lt5_nights": 0,
+          "recall_1430_pct": 0.0,
+          "recall_first_light_pct": 0.0,
+          "recall_predawn_pct": 0.0,
+          "gain_predawn_vs_1430_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gain_first_light_vs_1430_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cross_instrument_predawn_fa_pct": 0.0
+        }
+      }
+    }
+  },
+  "unseen_heldout_river_network": {
+    "n_unseen_sites": 90,
+    "n_huc2_basins": 16,
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "loro_all_2022_2025": {
+      "n_sites": 90,
+      "n_clusters": 16,
+      "n_common_nights": 51118,
+      "n_loro_pos_nights": 5111,
+      "recall_1430_pct": [
+        45.24,
+        24.69,
+        65.78
+      ],
+      "recall_1030_pct": [
+        59.05,
+        40.0,
+        78.1
+      ],
+      "recall_first_light_sr_p30_pct": [
+        84.15,
+        77.91,
+        90.4
+      ],
+      "recall_predawn_sr_m30_pct": [
+        83.21,
+        76.93,
+        89.5
+      ],
+      "ref_neg_alarm_predawn_pct": 0.057,
+      "ref_neg_alarm_first_light_pct": 0.278,
+      "paired_gain_predawn_vs_1430_pp": [
+        37.98,
+        21.88,
+        54.07
+      ],
+      "paired_gain_first_light_vs_1430_pp": [
+        38.92,
+        22.95,
+        54.88
+      ]
+    },
+    "april1_itt_factorial_2023_2025": {
+      "label": "Unseen Held-Out Free-Flowing CONUS Rivers (2023-2025 April-1 ITT)",
+      "eval_years": [
+        2023,
+        2024,
+        2025
+      ],
+      "n_enrolled_apr1_itt": 248,
+      "n_ge60_days": 240,
+      "n_partial_1_59_days": 1,
+      "n_zero_day_dark": 7,
+      "n_clusters_for_ci": 48,
+      "n_impaired_sy": 113,
+      "total_true_episodes": 3446,
+      "protocols": {
+        "grab_agency_clock": {
+          "true_ep_per_100_dayeq": 2.47,
+          "impaired_reach_cov_pct": 44.2,
+          "episode_miss_rate_pct": 95.7
+        },
+        "grab_first_light": {
+          "true_ep_per_100_dayeq": 3.02,
+          "impaired_reach_cov_pct": 56.8,
+          "episode_miss_rate_pct": 94.8
+        },
+        "grab_predawn_1p75": {
+          "true_ep_per_100_dayeq": 1.97,
+          "impaired_reach_cov_pct": 48.3,
+          "episode_miss_rate_pct": 96.6
+        },
+        "hyb20_random__agency": {
+          "true_ep_per_100_dayeq": 13.43,
+          "impaired_reach_cov_pct": 53.5,
+          "episode_miss_rate_pct": 76.8
+        },
+        "hyb20_random__first_light": {
+          "true_ep_per_100_dayeq": 13.77,
+          "impaired_reach_cov_pct": 62.0,
+          "episode_miss_rate_pct": 76.2
+        },
+        "hyb20_simple_history__agency": {
+          "true_ep_per_100_dayeq": 36.78,
+          "impaired_reach_cov_pct": 55.3,
+          "episode_miss_rate_pct": 36.5
+        },
+        "hyb20_simple_history__first_light": {
+          "true_ep_per_100_dayeq": 37.07,
+          "impaired_reach_cov_pct": 63.0,
+          "episode_miss_rate_pct": 36.0
+        },
+        "hyb20_composite__agency": {
+          "true_ep_per_100_dayeq": 36.32,
+          "impaired_reach_cov_pct": 54.3,
+          "episode_miss_rate_pct": 37.3
+        },
+        "hyb20_composite__first_light": {
+          "true_ep_per_100_dayeq": 36.64,
+          "impaired_reach_cov_pct": 63.1,
+          "episode_miss_rate_pct": 36.7
+        },
+        "hyb20_oracle__agency": {
+          "true_ep_per_100_dayeq": 48.53,
+          "impaired_reach_cov_pct": 54.8,
+          "episode_miss_rate_pct": 16.2
+        }
+      },
+      "contrasts": {
+        "simple_history_vs_random_clock_fixed": {
+          "rate_a": 36.780413306451614,
+          "rate_ref": 13.429087701612904,
+          "diff": 23.35132560483871,
+          "se": 4.194180729568402,
+          "ci95": [
+            14.91372230926129,
+            31.78892890041613
+          ],
+          "p_val": 1.207192791730094e-06,
+          "n_clusters": 48
+        },
+        "composite_vs_random_clock_fixed": {
+          "rate_a": 36.324826108870965,
+          "rate_ref": 13.429087701612904,
+          "diff": 22.89573840725806,
+          "se": 4.074816646437756,
+          "ci95": [
+            14.69826467359877,
+            31.093212140917352
+          ],
+          "p_val": 1.0111300370319043e-06,
+          "n_clusters": 48
+        },
+        "composite_vs_simple_history_clock_fixed": {
+          "rate_a": 36.324826108870965,
+          "rate_ref": 36.780413306451614,
+          "diff": -0.45558719758064825,
+          "se": 0.8357127472749678,
+          "ci95": [
+            -2.1368243891141057,
+            1.2256499939528092
+          ],
+          "p_val": 0.5882294716379097,
+          "n_clusters": 48
+        },
+        "first_light_vs_agency_within_grab": {
+          "rate_a": 3.023395497311828,
+          "rate_ref": 2.46896001344086,
+          "diff": 0.554435483870968,
+          "se": 0.16830753643901572,
+          "ci95": [
+            0.21584439405055128,
+            0.8930265736913847
+          ],
+          "p_val": 0.0018812016482394611,
+          "n_clusters": 48
+        },
+        "first_light_vs_agency_within_simple_hyb_ep": {
+          "rate_a": 37.07211189516129,
+          "rate_ref": 36.780413306451614,
+          "diff": 0.2916985887096786,
+          "se": 0.0877967242599323,
+          "ci95": [
+            0.1150743615432118,
+            0.4683228158761453
+          ],
+          "p_val": 0.0017337191096580273,
+          "n_clusters": 48
+        },
+        "first_light_vs_agency_within_simple_hyb_cov": {
+          "rate_a": 63.045442477876115,
+          "rate_ref": 55.32920353982301,
+          "diff": 7.7162389380531025,
+          "se": 1.6613523046444019,
+          "ci95": [
+            4.374029199221644,
+            11.058448676884561
+          ],
+          "p_val": 2.7668706558126033e-05,
+          "n_clusters": 48
+        }
+      }
+    }
+  }
+}

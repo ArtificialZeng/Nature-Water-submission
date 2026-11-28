@@ -1,0 +1,14 @@
+"""Automated pytest checks for the standalone DAPR Reproducibility Archive."""
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from verify_reproducibility_archive import verify_all
+
+
+def test_reproducibility_archive_complete_integrity() -> None:
+    verify_all()

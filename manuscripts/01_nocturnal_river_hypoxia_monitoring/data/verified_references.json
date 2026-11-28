@@ -1,0 +1,284 @@
+{
+  "Odum1956": {
+    "year": 1956,
+    "authors": [
+      "ODUM H."
+    ],
+    "title": "Primary Production in Flowing Waters1",
+    "journal": "Limnology and Oceanography",
+    "volume": "1",
+    "page": "102-117",
+    "doi": "10.4319/lo.1956.1.2.0102",
+    "crossref_http": 200,
+    "crossref_checked_utc": "2026-11-28T12:02:07.212932+00:00",
+    "crossref_type": "journal-article"
+  },
+  "Bernhardt2018": {
+    "year": 2017,
+    "authors": [
+      "Bernhardt E.",
+      "Heffernan J.",
+      "Grimm N.",
+      "Stanley E."
+    ],
+    "title": "The metabolic regimes of flowing waters",
+    "journal": "Limnology and Oceanography",
+    "volume": "63",
+    "page": null,
+    "doi": "10.1002/lno.10726",
+    "crossref_http": 200,
+    "crossref_checked_utc": "2026-11-28T12:02:08.145609+00:00",
+    "crossref_type": "journal-article"
+  },
+  "Battin2023": {
+    "year": 2023,
+    "authors": [
+      "Battin T.",
+      "Lauerwald R.",
+      "Bernhardt E.",
+      "Bertuzzo E."
+    ],
+    "title": "River ecosystem metabolism and carbon biogeochemistry in a changing world",
+    "journal": "Nature",
+    "volume": "613",
+    "page": "449-459",
+    "doi": "10.1038/s41586-022-05500-8",
+    "crossref_http": 200,
+    "crossref_checked_utc": "2026-11-28T12:02:09.304036+00:00",
+    "crossref_type": "journal-article"
+  },
+  "BensonKrause1984": {
+    "year": 1984,
+    "authors": [
+      "Benson B.",
+      "Krause D."
+    ],
+    "title": "The concentration and isotopic fractionation of oxygen dissolved in freshwater and seawater in equilibrium with the atmosphere1",
+    "journal": "Limnology and Oceanography",
+    "volume": "29",
+    "page": "620-632",
+    "doi": "10.4319/lo.1984.29.3.0620",
+    "crossref_http": 200,
+    "crossref_checked_utc": "2026-11-28T12:02:36.701919+00:00",
+    "crossref_type": "journal-article"
+  },
+  "Portner2010": {
+    "year": 2010,
+    "authors": [
+      "P\u00f6rtner H."
+    ],
+    "title": "Oxygen- and capacity-limitation of thermal tolerance: a matrix for integrating climate-related stressor effects in marine ecosystems",
+    "journal": "Journal of Experimental Biology",
+    "volume": "213",
+    "page": "881-893",
+    "doi": "10.1242/jeb.037523",
+    "crossref_http": 200,
+    "crossref_checked_utc": "2026-11-28T12:02:37.644405+00:00",
+    "crossref_type": "journal-article"
+  },
+  "vanVliet2023": {
+    "year": 2023,
+    "authors": [
+      "van Vliet M.",
+      "Thorslund J.",
+      "Strokal M.",
+      "Hofstra N."
+    ],
+    "title": "Global river water quality under climate change and hydroclimatic extremes",
+    "journal": "Nature Reviews Earth &amp; Environment",
+    "volume": "4",
+    "page": "687-702",
+    "doi": "10.1038/s43017-023-00472-3",
+    "crossref_http": 200,
+    "crossref_checked_utc": "2026-11-28T12:02:38.768376+00:00",
+    "crossref_type": "journal-article"
+  },
+  "Zhi2023": {
+    "year": 2023,
+    "authors": [
+      "Zhi W.",
+      "Klingler C.",
+      "Liu J.",
+      "Li L."
+    ],
+    "title": "Widespread deoxygenation in warming rivers",
+    "journal": "Nature Climate Change",
+    "volume": "13",
+    "page": "1105-1113",
+    "doi": "10.1038/s41558-023-01793-3",
+    "crossref_http": 200,
+    "crossref_checked_utc": "2026-11-28T12:02:39.698567+00:00",
+    "crossref_type": "journal-article"
+  },
+  "Graham2025": {
+    "year": 2025,
+    "authors": [
+      "Graham D.",
+      "Bierkens M.",
+      "Jones E.",
+      "Sutanudjaja E.",
+      "van Vliet M."
+    ],
+    "title": "Climate change drives low dissolved oxygen and increased hypoxia rates in rivers worldwide",
+    "journal": "Nature Climate Change",
+    "volume": "15",
+    "page": "1348-1354",
+    "doi": "10.1038/s41558-025-02483-y",
+    "crossref_http": 200,
+    "crossref_checked_utc": "2026-11-28T12:02:40.609247+00:00",
+    "crossref_type": "journal-article"
+  },
+  "Zhou2026": {
+    "year": 2026,
+    "authors": [
+      "Zhou Y.",
+      "Wang J.",
+      "Zhou L.",
+      "Zhang Y.",
+      "Deng J.",
+      "Zhi W.",
+      "Zhang Y.",
+      "Qin B."
+    ],
+    "title": "Widespread deoxygenation of freshwater ecosystems regularly reversed by nutrient management",
+    "journal": "Nature Geoscience",
+    "volume": "19",
+    "page": "922-930",
+    "doi": "10.1038/s41561-026-02024-y",
+    "crossref_http": 200,
+    "crossref_checked_utc": "2026-11-28T12:02:41.518920+00:00",
+    "crossref_type": "journal-article"
+  },
+  "Appling2018": {
+    "year": 2018,
+    "authors": [
+      "Appling A.",
+      "Read J.",
+      "Winslow L.",
+      "Arroita M."
+    ],
+    "title": "The metabolic regimes of 356 rivers in the United States",
+    "journal": "Scientific Data",
+    "volume": "5",
+    "page": null,
+    "doi": "10.1038/sdata.2018.292",
+    "crossref_http": 200,
+    "crossref_checked_utc": "2026-11-28T12:02:42.618928+00:00",
+    "crossref_type": "journal-article"
+  },
+  "Blaszczak2023": {
+    "year": 2022,
+    "authors": [
+      "Blaszczak J.",
+      "Koenig L.",
+      "Mejia F.",
+      "G\u00f3mez\u2010Gener L."
+    ],
+    "title": "Extent, patterns, and drivers of hypoxia in the world's streams and rivers",
+    "journal": "Limnology and Oceanography Letters",
+    "volume": "8",
+    "page": "453-463",
+    "doi": "10.1002/lol2.10297",
+    "crossref_http": 200,
+    "crossref_checked_utc": "2026-11-28T12:02:43.770361+00:00",
+    "crossref_type": "journal-article"
+  },
+  "Elfferich2024": {
+    "year": 2024,
+    "authors": [
+      "Elfferich I.",
+      "Bagshaw E.",
+      "Perkins R.",
+      "Johnes P.",
+      "Yates C.",
+      "Lloyd C.",
+      "Bowes M.",
+      "Halliday S."
+    ],
+    "title": "Interpretation of river water quality data is strongly controlled by measurement time and frequency",
+    "journal": "Science of The Total Environment",
+    "volume": "954",
+    "page": "176626",
+    "doi": "10.1016/j.scitotenv.2024.176626",
+    "crossref_http": 200,
+    "crossref_checked_utc": "2026-11-28T12:02:44.959616+00:00",
+    "crossref_type": "journal-article"
+  },
+  "USGS2006Wagner": {
+    "year": 2006,
+    "authors": [
+      "Wagner R.",
+      "Boulger R.",
+      "Oblinger C.",
+      "Smith B."
+    ],
+    "title": "Guidelines and standard procedures for continuous water-quality monitors: Station operation, record computation, and data reporting",
+    "journal": "Techniques and Methods",
+    "volume": null,
+    "page": null,
+    "doi": "10.3133/tm1D3",
+    "crossref_http": 200,
+    "crossref_checked_utc": "2026-11-28T12:02:46.095860+00:00",
+    "crossref_type": "report-component"
+  },
+  "USGS2020TM9A62": {
+    "year": 2020,
+    "authors": [
+      "Rounds S. A.",
+      "Wilde F. D.",
+      "Ritz G. F."
+    ],
+    "title": "Chapter A6.2. Dissolved oxygen (ver. 4.0): U.S. Geological Survey Techniques of Water-Resources Investigations, book 9",
+    "journal": "U.S. Geological Survey Techniques and Methods",
+    "volume": null,
+    "page": null,
+    "doi": "10.3133/tm9A6.2",
+    "crossref_http": 200,
+    "crossref_checked_utc": "2026-11-28T12:02:47.133493+00:00",
+    "crossref_type": "report-component"
+  },
+  "Iqbal1983": {
+    "year": 1983,
+    "authors": [
+      "Iqbal M."
+    ],
+    "title": "An Introduction to Solar Radiation",
+    "journal": "Academic Press",
+    "volume": null,
+    "page": null,
+    "doi": "10.1016/B978-0-12-373750-2.X5001-0",
+    "crossref_http": 200,
+    "crossref_checked_utc": "2026-11-28T12:02:48.038759+00:00",
+    "crossref_type": "edited-book"
+  },
+  "KaplanMeier1958": {
+    "year": 1958,
+    "authors": [
+      "Kaplan E.",
+      "Meier P."
+    ],
+    "title": "Nonparametric Estimation from Incomplete Observations",
+    "journal": "Journal of the American Statistical Association",
+    "volume": "53",
+    "page": "457-481",
+    "doi": "10.1080/01621459.1958.10501452",
+    "crossref_http": 200,
+    "crossref_checked_utc": "2026-11-28T12:02:49.013964+00:00",
+    "crossref_type": "journal-article"
+  },
+  "CameronMiller2015": {
+    "year": 2015,
+    "authors": [
+      "Colin Cameron A.",
+      "Miller D."
+    ],
+    "title": "A Practitioner\u2019s Guide to Cluster-Robust Inference",
+    "journal": "Journal of Human Resources",
+    "volume": "50",
+    "page": "317-372",
+    "doi": "10.3368/jhr.50.2.317",
+    "crossref_http": 200,
+    "crossref_checked_utc": "2026-11-28T12:02:50.045426+00:00",
+    "crossref_type": "journal-article"
+  }
+}

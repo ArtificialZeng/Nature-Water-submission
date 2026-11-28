@@ -1,0 +1,16 @@
+network,eval_year,decision_date,clock_window_cutoff,prior_active_sy_pool,enrolled_april1_itt,nested_ge60_complete_case,partial_1_59_days,dark_0_days,closed_pre_april1_excluded,multi_year_gap_reentry_ge60_not_enrolled,identity_check_ok
+United States (USGS),2022,2022-04-01,"2015-2021 (n=6,487)",132,132,130,1,1,0,0,True
+United States (USGS),2023,2023-04-01,"2015-2022 (n=7,229)",269,137,136,0,1,0,0,True
+United States (USGS),2024,2024-04-01,"2015-2023 (n=7,669)",406,137,132,0,5,0,1,True
+United States (USGS),Total,1 April annually,Frozen <= 31 Oct (t-1),406,406,398,1,7,0,1,True
+England (EA),2016,2016-04-01,"2012-2015 (n=96,970)",20,6,6,0,0,2,0,True
+England (EA),2017,2017-04-01,"2012-2016 (n=115,979)",27,5,4,0,1,2,0,True
+England (EA),2018,2018-04-01,"2012-2017 (n=127,202)",33,5,4,0,1,1,0,True
+England (EA),2019,2019-04-01,"2012-2018 (n=138,348)",41,7,6,1,0,1,0,True
+England (EA),2020,2020-04-01,"2012-2019 (n=160,839)",52,7,3,1,3,4,0,True
+England (EA),2021,2021-04-01,"2012-2020 (n=161,639)",67,14,13,1,0,1,3,True
+England (EA),2022,2022-04-01,"2012-2021 (n=179,892)",87,13,13,0,0,7,0,True
+England (EA),2023,2023-04-01,"2012-2022 (n=194,319)",108,19,18,0,1,2,0,True
+England (EA),2024,2024-04-01,"2012-2023 (n=213,976)",134,23,23,0,0,3,0,True
+England (EA),2025,2025-04-01,"2012-2024 (n=238,848)",171,34,34,0,0,3,0,True
+England (EA),Total,1 April annually,Frozen <= 31 Oct (t-1),171,133,124,3,6,26,3,True

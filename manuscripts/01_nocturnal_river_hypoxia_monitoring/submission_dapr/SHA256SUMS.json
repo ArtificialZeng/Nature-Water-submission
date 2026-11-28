@@ -1,0 +1,267 @@
+{
+  "generated_utc": "2026-11-28T15:49:17.486084+00:00",
+  "package_root": "D:\\AI_Science\\antigravity\\d4_natwater_dapr_submission_20261128",
+  "journal": "Nature Water",
+  "article_type": "Analysis",
+  "peer_review_mode": "Double-Anonymized Peer Review (DAPR)",
+  "publishing_option": "Traditional Subscription ($0 mandatory APC)",
+  "prior_versions_immutability_checks": {
+    "v5_manuscript_pdf": {
+      "path": "D:\\AI_Science\\antigravity\\d4_boost_nocturnal_river_hypoxia_20261125\\manuscript_d4_boost.pdf",
+      "bytes": 2227059,
+      "sha256": "fa232d98697dd01054a985aca99cd2c76f8834500f48ebdc72ac092c388fe7fe",
+      "matches_exact_pinned_sha": true
+    },
+    "v6_manuscript_pdf": {
+      "path": "D:\\AI_Science\\antigravity\\d4_v6_nature_water_20261128\\manuscript_d4_v6_nature_water.pdf",
+      "bytes": 2482136,
+      "sha256": "c40aebf1f375108132d155e1ff8dd74ecc40afcd17b29ce3bc05fbcd9a27e372",
+      "matches_exact_pinned_sha": true
+    },
+    "v7_manuscript_pdf": {
+      "path": "D:\\AI_Science\\antigravity\\d4_v7_nature_water_20261128\\manuscript_d4_v7_nature_water.pdf",
+      "bytes": 2639788,
+      "sha256": "8e7f2609a79b8c00a855d2b94d41f24e31914cb30634f71bc6b1a657f35b66b5",
+      "matches_exact_pinned_sha": true
+    },
+    "v8_manuscript_pdf": {
+      "path": "D:\\AI_Science\\antigravity\\d4_v8_nature_water_20261128\\manuscript_d4_v8_nature_water.pdf",
+      "bytes": 2733702,
+      "sha256": "2ea80801435e1227418359abf982b55f0ba0931371cf136186191883d71f6a04",
+      "matches_exact_pinned_sha": true
+    },
+    "v8_supplementary_pdf": {
+      "path": "D:\\AI_Science\\antigravity\\d4_v8_nature_water_20261128\\supplementary_d4_v8_nature_water.pdf",
+      "bytes": 3348701,
+      "sha256": "82a67477687ca0a4c6653c7f6f47f9163237fa01928327fba207214606c3bd95",
+      "matches_exact_pinned_sha": true
+    },
+    "v8_sha256sums_json": {
+      "path": "D:\\AI_Science\\antigravity\\d4_v8_nature_water_20261128\\SHA256SUMS.json",
+      "bytes": 9813,
+      "sha256": "ede9280f41ec1c260c7bdcee6000643a487d09effa46bc3fcc2f8775a266e3e2",
+      "matches_exact_pinned_sha": true
+    },
+    "presub_manuscript_pdf": {
+      "path": "D:\\AI_Science\\antigravity\\d4_v8_presubmission_package_20261128\\manuscript_d4_v8_nature_water_final.pdf",
+      "bytes": 2739146,
+      "sha256": "1e38d9b7bcd6c90deb04ec360d8b4a4ad2fe8d4c71a31d5ef4b2b5f3bd1c1b06",
+      "matches_exact_pinned_sha": true
+    },
+    "presub_supplementary_pdf": {
+      "path": "D:\\AI_Science\\antigravity\\d4_v8_presubmission_package_20261128\\supplementary_d4_v8_nature_water_final.pdf",
+      "bytes": 3355243,
+      "sha256": "47a22be4e50382be26a5f7f570bb6f50be3c983bd6e6cf969122e2fa04791035",
+      "matches_exact_pinned_sha": true
+    },
+    "presub_cover_letter_pdf": {
+      "path": "D:\\AI_Science\\antigravity\\d4_v8_presubmission_package_20261128\\COVER_LETTER_D4_v8_NATURE_WATER_FINAL.pdf",
+      "bytes": 219741,
+      "sha256": "e8f9253b50f4a7a1f850047e3a36f2b62458e375690d499b9879fb50d883f3c3",
+      "matches_exact_pinned_sha": true
+    },
+    "presub_sha256sums_json": {
+      "path": "D:\\AI_Science\\antigravity\\d4_v8_presubmission_package_20261128\\SHA256SUMS.json",
+      "bytes": 6678,
+      "sha256": "ab950ec3613efcbacab2b6502c4e9a58198ff0e6bb1cfa11a3f6146ce5ef3cf9",
+      "matches_exact_pinned_sha": true
+    }
+  },
+  "official_reference_forms": {
+    "nr_reporting_summary": {
+      "rel_path": "official_reference_forms/nr-reporting-summary-flat.pdf",
+      "pages": 7,
+      "bytes": 437072,
+      "sha256": "5ab917d5dd2ad4c2f6ed5067d43119e3235095cde9a46488b2972e5c89a19fd6"
+    },
+    "np_double_anon_peer_review": {
+      "rel_path": "official_reference_forms/np-double-anon-peer-review.pdf",
+      "pages": 1,
+      "bytes": 62909,
+      "sha256": "79b54849d3fa78ce5f384e6ced58bdb2e54079ca7a484e82b37de1802924c0f4"
+    }
+  },
+  "pdfs": {
+    "manuscript": {
+      "filename": "Manuscript_Nocturnal_River_Hypoxia_DAPR.pdf",
+      "path": "D:\\AI_Science\\antigravity\\d4_natwater_dapr_submission_20261128\\Manuscript_Nocturnal_River_Hypoxia_DAPR.pdf",
+      "pages": 12,
+      "bytes": 2705072,
+      "sha256": "71860ccc56039eba48b40df03a7756ca84f8292c118625495d61c890efb9cf69",
+      "blinded": true,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "",
+        "producer": "",
+        "creationDate": "",
+        "modDate": "",
+        "trapped": "",
+        "encryption": ""
+      }
+    },
+    "supplementary": {
+      "filename": "Supplementary_Information_Nocturnal_River_Hypoxia_DAPR.pdf",
+      "path": "D:\\AI_Science\\antigravity\\d4_natwater_dapr_submission_20261128\\Supplementary_Information_Nocturnal_River_Hypoxia_DAPR.pdf",
+      "pages": 11,
+      "bytes": 3255764,
+      "sha256": "3a6e0a6b1deb7074560d55286473bc7d2aa4017840346447449cc56d94c285ba",
+      "blinded": true,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "",
+        "producer": "",
+        "creationDate": "",
+        "modDate": "",
+        "trapped": "",
+        "encryption": ""
+      }
+    },
+    "reporting_summary": {
+      "filename": "Reporting_Summary_DAPR_Draft.pdf",
+      "path": "D:\\AI_Science\\antigravity\\d4_natwater_dapr_submission_20261128\\Reporting_Summary_DAPR_Draft.pdf",
+      "pages": 4,
+      "bytes": 282655,
+      "sha256": "43c4997440ac11fc1b1b3e7261ed236264e17223836269e537599d9785e592d6",
+      "blinded": true,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "",
+        "producer": "",
+        "creationDate": "",
+        "modDate": "",
+        "trapped": "",
+        "encryption": ""
+      }
+    },
+    "cover_letter": {
+      "filename": "Cover_Letter_NatureWater_EditorOnly.pdf",
+      "path": "D:\\AI_Science\\antigravity\\d4_natwater_dapr_submission_20261128\\Cover_Letter_NatureWater_EditorOnly.pdf",
+      "pages": 2,
+      "bytes": 213835,
+      "sha256": "47a13676596d94d2b3765e11ef3bebb5895f145178e67f78b12291bc4fd97273",
+      "blinded": false,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "Cover Letter \u2014 Nature Water Analysis (Editor-Only)",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+        "producer": "Skia/PDF m158",
+        "creationDate": "D:20261128154916+00'00'",
+        "modDate": "D:20261128154916+00'00'",
+        "trapped": "",
+        "encryption": ""
+      }
+    }
+  },
+  "reproducibility_zip": {
+    "filename": "Reproducibility_Archive_Nocturnal_River_Hypoxia_DAPR.zip",
+    "bytes": 80126,
+    "sha256": "648f83d4a1e8ad249621e5b81db1f3d0d54f400e5ca274462924373850143d15",
+    "n_total_files_in_zip": 24
+  },
+  "n_files_hashed": 22,
+  "files": {
+    "Cover_Letter_NatureWater_EditorOnly.md": {
+      "bytes": 10738,
+      "sha256": "d08032d97b7619bef39fa5176e0e77254e0c4b6b0c47e3d3d89548e237b7a85d"
+    },
+    "Cover_Letter_NatureWater_EditorOnly.pdf": {
+      "bytes": 213835,
+      "sha256": "47a13676596d94d2b3765e11ef3bebb5895f145178e67f78b12291bc4fd97273"
+    },
+    "Manuscript_Nocturnal_River_Hypoxia_DAPR.md": {
+      "bytes": 62048,
+      "sha256": "0a35b93bb55f3374b8ef4e89097761a53e0899e382dd9dea43c35a7bf7d06bd5"
+    },
+    "Manuscript_Nocturnal_River_Hypoxia_DAPR.pdf": {
+      "bytes": 2705072,
+      "sha256": "71860ccc56039eba48b40df03a7756ca84f8292c118625495d61c890efb9cf69"
+    },
+    "Reporting_Summary_DAPR_Draft.md": {
+      "bytes": 16318,
+      "sha256": "f15b32f07a2621c5feff8e6950a94ea4d76db75a5f6a243757652ef0a5a2b4e4"
+    },
+    "Reporting_Summary_DAPR_Draft.pdf": {
+      "bytes": 282655,
+      "sha256": "43c4997440ac11fc1b1b3e7261ed236264e17223836269e537599d9785e592d6"
+    },
+    "Reproducibility_Archive_Nocturnal_River_Hypoxia_DAPR.zip": {
+      "bytes": 80126,
+      "sha256": "648f83d4a1e8ad249621e5b81db1f3d0d54f400e5ca274462924373850143d15"
+    },
+    "Supplementary_Information_Nocturnal_River_Hypoxia_DAPR.md": {
+      "bytes": 66580,
+      "sha256": "6788108316ed41f8e5b84871db57461381e72533b9a4387aab8da92a61e1bc9b"
+    },
+    "Supplementary_Information_Nocturnal_River_Hypoxia_DAPR.pdf": {
+      "bytes": 3255764,
+      "sha256": "3a6e0a6b1deb7074560d55286473bc7d2aa4017840346447449cc56d94c285ba"
+    },
+    "audit_renders/cover_letter_editor_only_p01.png": {
+      "bytes": 462624,
+      "sha256": "9f8304b2faa1d7ac3c0fa94ab5624f38f6dba988c8251b855c55430a26edd960"
+    },
+    "audit_renders/cover_letter_editor_only_p02.png": {
+      "bytes": 419636,
+      "sha256": "ae600feb2c9c22c7b7efd5d8cae158526f3b808b9fe3083739d7d0a47a0f0a33"
+    },
+    "audit_renders/manuscript_dapr_p01.png": {
+      "bytes": 428155,
+      "sha256": "c2816a654d709363ce3af8908bdc7fcfa33a2caa9f09da075dcf3c30fc8d304f"
+    },
+    "audit_renders/manuscript_dapr_p11.png": {
+      "bytes": 523234,
+      "sha256": "02b61f552c93ec322ce7cc6cb9772abde12a106c08b9404c90a7b7e6b2c55021"
+    },
+    "audit_renders/manuscript_dapr_p12.png": {
+      "bytes": 428988,
+      "sha256": "816a3d206a82ffd30cf70b2fa3d81074141dba8a0dd4c8e676cd8e93824a7966"
+    },
+    "audit_renders/reporting_summary_dapr_p01.png": {
+      "bytes": 452296,
+      "sha256": "9992f62223585a68f028ed092448fae9b41d6c2ca00c1938894cb5d45e0c2819"
+    },
+    "audit_renders/reporting_summary_dapr_p04.png": {
+      "bytes": 77814,
+      "sha256": "2da8e10fa49817d243546dc2a3ad07e89d095c70fc6ce5b8fefa80215ba1c6de"
+    },
+    "audit_renders/supplementary_dapr_p01.png": {
+      "bytes": 356521,
+      "sha256": "2480f14a74cecbff1d4138d7bf6f54b89814e2a50215a4c34f93d6becacc5a9d"
+    },
+    "audit_renders/supplementary_dapr_p11.png": {
+      "bytes": 449116,
+      "sha256": "8398ce33f9a898a029f2bb71abad6bb77b35e728325e717e7b4fe8954a14172a"
+    },
+    "official_reference_forms/np-double-anon-peer-review.pdf": {
+      "bytes": 62909,
+      "sha256": "79b54849d3fa78ce5f384e6ced58bdb2e54079ca7a484e82b37de1802924c0f4"
+    },
+    "official_reference_forms/nr-reporting-summary-flat.pdf": {
+      "bytes": 437072,
+      "sha256": "5ab917d5dd2ad4c2f6ed5067d43119e3235095cde9a46488b2972e5c89a19fd6"
+    },
+    "scripts/build_dapr_submission_package.py": {
+      "bytes": 87650,
+      "sha256": "bc37198aa5cbd839fe67611de75362fc8ed54bc97c734b873ccd90e982d068c3"
+    },
+    "tests/test_dapr_submission_package.py": {
+      "bytes": 12834,
+      "sha256": "bae65c223243542d5686054276ba5e45a320a709c7828447b4837e39a824f622"
+    }
+  }
+}

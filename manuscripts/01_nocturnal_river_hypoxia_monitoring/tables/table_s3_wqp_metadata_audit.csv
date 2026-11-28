@@ -1,0 +1,10 @@
+subset,n_pairs,n_sites,pearson_r,mean_bias_mgL,median_abs_err_mgL,mae_mgL,p90_abs_err_mgL,pct_within_0p2_mgL,pct_within_0p5_mgL,lt5_agreement_pct,lt5_kappa
+Raw IV WQP cache (unfiltered raw baseline),1287,76,0.9606,-0.027,0.2,0.28,0.7,66.3,86.9,98.9,0.815
+Clean Accepted + Routine + Water (all),851,59,0.9667,-0.011,0.1,0.25,0.6,69.3,89.3,99.1,0.857
+Clean: same-minute pairs (dt = 0 min),482,57,0.9773,-0.019,0.1,0.19,0.4,75.5,92.7,99.6,0.887
+Clean: non-zero offset (0 < dt <= 30 min),369,51,0.9588,0.0,0.2,0.33,0.7,61.2,84.8,98.4,0.841
+Clean: strictly non-identical (abs diff > 0),626,59,0.9572,-0.015,0.2,0.34,0.7,58.3,85.5,98.7,0.827
+Clean: cross-sectional methods only,718,57,0.9626,-0.023,0.2,0.27,0.6,66.7,88.3,99.0,0.795
+Clean: cross-sectional & non-identical,568,57,0.9526,-0.029,0.2,0.34,0.7,57.9,85.2,98.8,0.768
+Clean: threshold neighborhood (4-6 mg L⁻¹),91,29,0.6932,-0.073,0.2,0.35,0.8,61.5,81.3,91.2,0.78
+Clean: persistent >=2 h event days,49,17,0.921,-0.143,0.2,0.38,1.02,63.3,81.6,85.7,0.717
